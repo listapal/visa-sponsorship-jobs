@@ -1,10 +1,11 @@
 # Visa sponsorship jobs in Portugal
 
-39 open jobs, newest first. Updated Jan 1, 2027.
+43 open jobs, newest first. Updated Jan 1, 2027.
 
 | Job | Company | Place | Posted |
 |---|---|---|---|
 | [Senior Legal Counsel, Product](https://jobs.ashbyhq.com/n8n/cc7a3cf6-44ea-4a49-9a0b-f929dea2a0d7 "We can sponsor visas to Germany;") | n8n | Portugal | Dec 29 |
+| [Senior Product Builder](https://vivid.jobs.personio.de/job/2955632 "We support relocation to Cyprus  visa, package  when needed.") | Vivid Money GmbH | Portugal | Dec 29 |
 | [GTM Strategy & Operations Manager, Post-Sales](https://jobs.ashbyhq.com/n8n/9f0b9aa8-d6d2-4284-b09a-440300db797b "We can sponsor visas to Germany;") | n8n | Portugal | Dec 28 |
 | [GTM Strategy & Operations Manager, EMEA](https://jobs.ashbyhq.com/n8n/a507eaef-98fd-4798-b233-5260eadd57e9 "We can sponsor visas to Germany;") | n8n | Portugal | Dec 28 |
 | [Senior Customer Success Manager - French speaking (Remote)](https://jobs.ashbyhq.com/n8n/a443f3d2-a2e6-4cb6-a443-3e8bcf447776 "We can sponsor visas to Germany;") | n8n | Portugal | Dec 28 |
@@ -27,6 +28,7 @@
 | [Senior Solutions Engineer (Remote Europe)](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725 "We can sponsor visas to Germany;") | n8n | Portugal | Nov 26 |
 | [Strategic Account Executive DACH](https://jobs.ashbyhq.com/n8n/e38fc9a1-7ad8-4b6e-891e-e6941079c6d4 "We can sponsor visas to Germany;") | n8n | Portugal | Nov 25 |
 | [Strategic Account Executive (French Speaking)](https://jobs.ashbyhq.com/n8n/00cff9dc-f7fc-4f71-836f-ce68acf5fb71 "We can sponsor visas to Germany;") | n8n | Portugal | Nov 25 |
+| [Site Reliability Engineer](https://apply.workable.com/j/AE780D0EA2 "Visa and work permit support if required") | FP Markets | Portugal | Nov 24 |
 | [Enterprise Account Executive South (Remote South)](https://jobs.ashbyhq.com/n8n/061c8190-1dbc-4245-9703-31ab2ae1818c "We can sponsor visas to Germany;") | n8n | Portugal | Nov 24 |
 | [Senior Customer Success Manager - German Speaking (Remote)](https://jobs.ashbyhq.com/n8n/42792a93-7090-40b1-a2fe-632ad230c08c "We can sponsor visas to Germany;") | n8n | Portugal | Nov 23 |
 | [Head of Product Design](https://jobs.ashbyhq.com/n8n/eee6e2dc-c565-4cef-adee-a054b59b1c28 "We can sponsor visas to Germany;") | n8n | Portugal | Nov 19 |
@@ -43,5 +45,7 @@
 | [Senior Product Manager - Core Platform (Engine, Scale & Reliability)](https://jobs.ashbyhq.com/n8n/d418f8fb-b2f2-405e-8f22-db73dcf4e8b4 "We can sponsor visas to Germany;") | n8n | Portugal | Oct 22 |
 | [Senior Product Manager (Licensing & Billing)](https://jobs.ashbyhq.com/n8n/163162f1-9873-45b4-932e-aff27beea78a "We can sponsor visas to Germany;") | n8n | Portugal | Oct 22 |
 | [Internal Context Engineer](https://jobs.ashbyhq.com/n8n/d16d63fa-2198-4bde-8b00-b8bf30f19644 "We can sponsor visas to Germany;") | n8n | Portugal | Oct 13 |
+| [Hebrew](https://apply.workable.com/j/3419795776 "VISA Support so you can move to Portugal in a smoother way") | Atlean World | Lisbon, Lisbon, Portugal | May 21, 2025 |
+| [: Business Developer - FlexTeam Pods (Salesforce & CRM Services)](https://apply.workable.com/j/C8FB1F2204 "… Kompetenza - Sponsorship Available - Option to move to move to Dubai if outside …") | MaxAccelerate | Portugal | Feb 28, 2025 |
 
 [All countries](../README.md)

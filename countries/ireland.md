@@ -1,6 +1,6 @@
 # Visa sponsorship jobs in Ireland
 
-50 open jobs, newest first. Updated Jan 1, 2027.
+51 open jobs, newest first. Updated Jan 1, 2027.
 
 | Job | Company | Place | Posted |
 |---|---|---|---|
@@ -54,5 +54,6 @@
 | [Enterprise Solutions Engineer](https://job-boards.greenhouse.io/verkada/jobs/5236678007 "We do sponsor and take over sponsorship of employment visas for this role.") | Verkada | Ireland | Sep 18 |
 | [Account Executive, Startups](https://job-boards.greenhouse.io/anthropic/jobs/5391313008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Dublin, IE | Sep 7 |
 | [Head of Deal Desk - International](https://job-boards.greenhouse.io/anthropic/jobs/5358100008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Dublin, IE | Jul 24 |
+| [Electrical Lineman](https://apply.workable.com/j/B3644449A1 "Full Visa Sponsorship is on offer") | Job Bridge Global | Dublin, County Dublin, Ireland and 5 more | Jan 28, 2026 |
 
 [All countries](../README.md)

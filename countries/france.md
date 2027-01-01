@@ -1,6 +1,6 @@
 # Visa sponsorship jobs in France
 
-26 open jobs, newest first. Updated Jan 1, 2027.
+27 open jobs, newest first. Updated Jan 1, 2027.
 
 | Job | Company | Place | Posted |
 |---|---|---|---|
@@ -30,5 +30,6 @@
 | [Sourcer, AI Research & Engineering](https://jobs.ashbyhq.com/genesis/7c821c7f-3f0d-4afd-8eee-6c47430c9d8d "Visa sponsorship and relocation support") | Genesis | Paris | Jun 18 |
 | [Customer Success Manager, Southern Europe](https://job-boards.greenhouse.io/anthropic/jobs/5063099008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Paris, France | Jan 12, 2026 |
 | [Backend Engineer (Paris)](https://traderepublic.com/en-de/about?jobId=6539038003&gh_jid=6539038003 "… are based in Paris, France — relocation and visa support is provided if required.") | Trade Republic | Paris | Nov 20, 2025 |
+| [Maximo Developer -Contract or Perm](https://apply.workable.com/j/370EF4B9D5 "Option to relocate to Dubai - Sponsorship available after probation.") | MaxAccelerate | France | Jun 2, 2025 |
 
 [All countries](../README.md)

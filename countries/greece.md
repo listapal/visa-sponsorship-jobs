@@ -1,6 +1,6 @@
 # Visa sponsorship jobs in Greece
 
-28 open jobs, newest first. Updated Jan 1, 2027.
+31 open jobs, newest first. Updated Jan 1, 2027.
 
 | Job | Company | Place | Posted |
 |---|---|---|---|
@@ -22,6 +22,7 @@
 | [GTM Engineer](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d "We can sponsor visas to Germany;") | n8n | Greece | Nov 30 |
 | [Digital Programs and Webinar Manager](https://jobs.ashbyhq.com/n8n/6f3802ee-d01f-4009-8076-12e266d49ccf "We can sponsor visas to Germany;") | n8n | Greece | Nov 30 |
 | [Group Product Manager - AI Experience](https://jobs.ashbyhq.com/n8n/e59937c7-8c6b-4023-83df-7f755accf6f7 "We can sponsor visas to Germany;") | n8n | Greece | Nov 27 |
+| [Head Baker](https://apply.workable.com/j/C6A23A3429 "Immigration legal assistance") | MADEL FOOD Ltd. | Glyfada, Attica, Greece | Nov 26 |
 | [Senior Solutions Engineer (Remote Europe)](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725 "We can sponsor visas to Germany;") | n8n | Greece | Nov 26 |
 | [Senior Customer Success Manager - German Speaking (Remote)](https://jobs.ashbyhq.com/n8n/42792a93-7090-40b1-a2fe-632ad230c08c "We can sponsor visas to Germany;") | n8n | Greece | Nov 23 |
 | [Head of Global Enterprise Renewals (EMEA - Remote)](https://jobs.ashbyhq.com/n8n/3d7b16dc-f9c2-4d3e-bac5-83abc21d8b48 "We can sponsor visas to Germany;") | n8n | Greece | Nov 19 |
@@ -32,5 +33,7 @@
 | [Senior Product Manager (Enterprise)](https://jobs.ashbyhq.com/n8n/bcf96878-d41a-479d-b506-7753356077c4 "We can sponsor visas to Germany;") | n8n | Greece | Oct 22 |
 | [Senior Product Manager - Core Platform (Engine, Scale & Reliability)](https://jobs.ashbyhq.com/n8n/d418f8fb-b2f2-405e-8f22-db73dcf4e8b4 "We can sponsor visas to Germany;") | n8n | Greece | Oct 22 |
 | [Senior Product Manager (Licensing & Billing)](https://jobs.ashbyhq.com/n8n/163162f1-9873-45b4-932e-aff27beea78a "We can sponsor visas to Germany;") | n8n | Greece | Oct 22 |
+| [Baker (Artisan Bread Specialist)](https://apply.workable.com/j/228E59FA2B "Immigration legal assistance") | MADEL FOOD Ltd. | Glyfada, Attica, Greece | Mar 23 |
+| [Portuguese Customer Advisor \| Athens](https://apply.workable.com/j/481AB3E132 "Visa support") | Cross Border Talents | Athens, Attica, Greece | Feb 22, 2022 |
 
 [All countries](../README.md)

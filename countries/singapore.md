@@ -1,6 +1,6 @@
 # Visa sponsorship jobs in Singapore
 
-51 open jobs, newest first. Updated Jan 1, 2027.
+52 open jobs, newest first. Updated Jan 1, 2027.
 
 | Job | Company | Place | Posted |
 |---|---|---|---|
@@ -53,6 +53,7 @@
 | [Research Engineer (General)](https://jobs.ashbyhq.com/hud/bc86fc3d-d469-4ebc-83c8-c1a6e70cee3c "Visa Sponsorship: We provide support for relocation and visas for strong full-time candidates to …") | HUD | Singapore | Apr 24 |
 | [Senior OTC Trader](https://job-boards.eu.greenhouse.io/gsrmarkets/jobs/4802785101 "Immigration and relocation support where required.") | GSR | Singapore; London | Mar 17 |
 | [Deployment Lead, NYC](https://jobs.ashbyhq.com/aaru/807d62c0-7bc4-453c-9a60-d6e35b65c993 "… equity participation, we offer comprehensive medical, vision, and dental coverage, visa sponsorship and relocation …") | Aaru | Singapore | Mar 10 |
+| [Project Coordinator](https://apply.workable.com/j/FB53EC2044 "Company willing to sponsor work permit.") | fuku | Singapore, Singapore, Singapore | Jan 22, 2026 |
 | [Quant Trader - Asia](https://job-boards.eu.greenhouse.io/gsrmarkets/jobs/4711059101 "Immigration and relocation support where required.") | GSR | Singapore | Dec 9, 2025 |
 | [Legal Consultant - Japanese Speakers (Remote)](https://www.axiomlaw.com/careers/lawyers/available-positions/8015992002?gh_jid=8015992002 "We support work visa sponsorship and offers remote work arrangements in Singapore and Hong …") | Axiom Talent Platform | APAC - Singapore - Singapore | May 29, 2025 |
 

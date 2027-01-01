@@ -1,6 +1,6 @@
 # Visa sponsorship jobs in Poland
 
-39 open jobs, newest first. Updated Jan 1, 2027.
+40 open jobs, newest first. Updated Jan 1, 2027.
 
 | Job | Company | Place | Posted |
 |---|---|---|---|
@@ -37,6 +37,7 @@
 | [Senior Product Manager - Core Platform (Engine, Scale & Reliability)](https://jobs.ashbyhq.com/n8n/d418f8fb-b2f2-405e-8f22-db73dcf4e8b4 "We can sponsor visas to Germany;") | n8n | Poland | Oct 22 |
 | [Senior Product Manager (Licensing & Billing)](https://jobs.ashbyhq.com/n8n/163162f1-9873-45b4-932e-aff27beea78a "We can sponsor visas to Germany;") | n8n | Poland | Oct 22 |
 | [Internal Context Engineer](https://jobs.ashbyhq.com/n8n/d16d63fa-2198-4bde-8b00-b8bf30f19644 "We can sponsor visas to Germany;") | n8n | Poland | Oct 13 |
+| [Palantir Foundry Engineer (Relocation to Abu Dhabi, UAE)](https://apply.workable.com/j/23642A5F51 "Full immigration support for your move to the UAE.") | Unit8 SA | Kraków, Lesser Poland Voivodeship, Poland and 2 more | Oct 13 |
 | [QA Automation Engineer](https://job-boards.greenhouse.io/verkada/jobs/5237420007 "We do sponsor and take over sponsorship of employment visas for this role.") | Verkada | Poland | Sep 17 |
 | [Chief Revenue & Analytics Officer](https://jobs.ashbyhq.com/hostinger/fdbd3580-d411-4fc5-a00d-b61dd687cbd2 "… you move, we handle it in person: visas, somewhere to live while you find …") | Hostinger | Poland | Aug 27 |
 | [Go Software Engineer](https://job-boards.greenhouse.io/verkada/jobs/4702541007 "We do sponsor and take over sponsorship of employment visas for this role.") | Verkada | Poland | Apr 9, 2025 |

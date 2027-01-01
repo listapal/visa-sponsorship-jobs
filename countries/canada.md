@@ -1,6 +1,6 @@
 # Visa sponsorship jobs in Canada
 
-19 open jobs, newest first. Updated Jan 1, 2027.
+23 open jobs, newest first. Updated Jan 1, 2027.
 
 | Job | Company | Place | Posted |
 |---|---|---|---|
@@ -20,8 +20,12 @@
 | [Advocacy Engagement Coordinator at Hillel Waterloo/Laurier](https://job-boards.greenhouse.io/hillel/jobs/4685755005 "Relocation to Canada is supported, with visa sponsorship available for qualified candidates.") | Hillel International | Waterloo, Ontario, Canada | Apr 17 |
 | [Senior/Staff Backend Engineer](https://jobs.ashbyhq.com/dualentry/bb7da28b-f93b-42ff-87dd-10fde58bb359 "Visa sponsorship and relocation support for a move to NYC  after 2 years’ tenure ") | DualEntry | Remote (Canada) | Feb 9, 2026 |
 | [Technical Recruiter (Remote EU, LATAM, NAMER)](https://jobs.ashbyhq.com/dualentry/cfe8b7ae-6a38-4e4e-986c-596131d6fb3e "Visa sponsorship and relocation support for a move to NYC  after 2 years’ tenure ") | DualEntry | Remote (Canada) | Jan 31, 2026 |
+| [Nurse](https://apply.workable.com/j/81A56EBAA1 "Visa sponsorship and full relocation support") | Job Bridge Global | Toronto, Ontario, Canada and 14 more | Sep 3, 2025 |
 | [General Manager - OS Platform Business Unit](https://jobs.lever.co/shakudo/515fc594-fd63-4568-b407-11d616f16d67 "Immigration support through Canada's Express Entry program for strategic hires") | Shakudo | Toronto, ON | Jul 23, 2025 |
 | [Développeur.euse Java / Java Developer](https://jobs.lever.co/bounteous/d20bbaff-d10b-42c9-a1f1-f765c03a2680 "Bounteous is willing to sponsor eligible candidates for employment visas.") | Bounteous | Montreal, QC | Jun 27, 2025 |
+| [General Practitioner / Family Physician – High-Demand NE Calgary Clinic](https://advantagemedicalstaffing.teamtailor.com/jobs/5915118-general-practitioner-family-physician-high-demand-ne-calgary-clinic "CPSA licensing and immigration support provided for international GPs") | Advantage Medical Staffing | Calgary, Canada | May 11, 2025 |
+| [General Practitioner / Family Physician – High-Volume Clinic in Scarborough, Ontario](https://advantagemedicalstaffing.teamtailor.com/jobs/5915097-general-practitioner-family-physician-high-volume-clinic-in-scarborough-ontario "Licensing and immigration support available for UK/international candidates") | Advantage Medical Staffing | Toronto, Canada | May 11, 2025 |
+| [General Practitioner / Family Physician – High-Demand Clinic in Barrie, Ontario](https://advantagemedicalstaffing.teamtailor.com/jobs/5914842-general-practitioner-family-physician-high-demand-clinic-in-barrie-ontario "Full CPSO licensing, relocation, and immigration assistance provided") | Advantage Medical Staffing | Barrie, Canada | May 10, 2025 |
 | [4-year University Degree Required - Children's English Teacher in Japan](https://job-boards.greenhouse.io/amity/jobs/7049588002 "Visa sponsorship") | Amity | Canada | Dec 2, 2023 |
 
 [All countries](../README.md)

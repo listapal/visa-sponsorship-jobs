@@ -1,24 +1,24 @@
 # Visa sponsorship jobs
 
-**2,208 open jobs at 195 companies whose ad says they sponsor a visa.** Updated every day, last on Jan 1, 2027.
+**2,459 open jobs at 256 companies whose ad says they sponsor a visa.** Updated every day, last on Jan 1, 2027.
 
 ### [Search all jobs](https://listapal.pages.dev/visa-sponsorship-jobs)
 
 Each job comes straight from the company's own career page. Point at a job to see what its ad says about the visa. Star this page to find it again tomorrow.
 
-**By country:** [United States](countries/united-states.md) 1,668, [United Kingdom](countries/united-kingdom.md) 237, [Germany](countries/germany.md) 86, [Spain](countries/spain.md) 64, [Singapore](countries/singapore.md) 51, [Ireland](countries/ireland.md) 50, [Netherlands](countries/netherlands.md) 48, [Portugal](countries/portugal.md) 39, [Poland](countries/poland.md) 39, [Austria](countries/austria.md) 39, [Denmark](countries/denmark.md) 36, [Czechia](countries/czechia.md) 36, [Finland](countries/finland.md) 36, [Belgium](countries/belgium.md) 35, [Hungary](countries/hungary.md) 33, [Bulgaria](countries/bulgaria.md) 31, [Croatia](countries/croatia.md) 29, [Estonia](countries/estonia.md) 28, [Greece](countries/greece.md) 28, [Norway](countries/norway.md) 27, [Latvia](countries/latvia.md) 27, [Serbia](countries/serbia.md) 27, [Slovenia](countries/slovenia.md) 26, [Lithuania](countries/lithuania.md) 26, [France](countries/france.md) 26, [Slovakia](countries/slovakia.md) 25, [Japan](countries/japan.md) 23, [Australia](countries/australia.md) 22, [Cyprus](countries/cyprus.md) 21, [Canada](countries/canada.md) 19, [South Korea](countries/south-korea.md) 13, [India](countries/india.md) 12, [United Arab Emirates](countries/united-arab-emirates.md) 11, [Romania](countries/romania.md) 8, [Switzerland](countries/switzerland.md) 6, [Italy](countries/italy.md) 6, [Hong Kong](countries/hong-kong.md) 5
+**By country:** [United States](countries/united-states.md) 1,745, [United Kingdom](countries/united-kingdom.md) 269, [Germany](countries/germany.md) 95, [Spain](countries/spain.md) 77, [Netherlands](countries/netherlands.md) 61, [Singapore](countries/singapore.md) 52, [Ireland](countries/ireland.md) 51, [Japan](countries/japan.md) 47, [Portugal](countries/portugal.md) 43, [Cyprus](countries/cyprus.md) 43, [Poland](countries/poland.md) 40, [Austria](countries/austria.md) 39, [Denmark](countries/denmark.md) 38, [Czechia](countries/czechia.md) 36, [Finland](countries/finland.md) 36, [Belgium](countries/belgium.md) 35, [Australia](countries/australia.md) 34, [Hungary](countries/hungary.md) 33, [Serbia](countries/serbia.md) 31, [Bulgaria](countries/bulgaria.md) 31, [Greece](countries/greece.md) 31, [Croatia](countries/croatia.md) 29, [Estonia](countries/estonia.md) 28, [Norway](countries/norway.md) 27, [Latvia](countries/latvia.md) 27, [France](countries/france.md) 27, [Slovenia](countries/slovenia.md) 26, [Lithuania](countries/lithuania.md) 26, [Slovakia](countries/slovakia.md) 25, [Canada](countries/canada.md) 23, [China](countries/china.md) 21, [United Arab Emirates](countries/united-arab-emirates.md) 19, [India](countries/india.md) 14, [South Korea](countries/south-korea.md) 13, [Romania](countries/romania.md) 8, [Switzerland](countries/switzerland.md) 7, [Italy](countries/italy.md) 6, [Hong Kong](countries/hong-kong.md) 5, [Malaysia](countries/malaysia.md) 5
 
 ## Newest in the United States
 
 | Job | Company | Place | Posted |
 |---|---|---|---|
 | [Scientist, In Vivo Pharmacology — Night Shift](https://jobs.ashbyhq.com/Capable/fc79d462-8c61-430d-bc46-545ad7d897b1 "We support visa sponsorship where appropriate, including O-1, H-1B, J-1, TN, and other employment-based …") | Capable Labs | San Francisco | Jan 1 |
+| [Growth & Marketing Intern / New Graduate](https://jobs.ashbyhq.com/Clera/220318b0-3382-4e64-a38c-7e830ebd6290 "Visa sponsorship is available.") | Clera | San Francisco | Jan 1 |
 | [Manager, Procurement - IT & Professional Services](https://jobs.lever.co/allegiantair/116a8d70-2c84-4c22-b857-85568f9620f2 "Visa Sponsorship Available") | Allegiant | Las Vegas, NV | Dec 31 |
 | [SOX Lead, Technical Accounting](https://job-boards.greenhouse.io/anthropic/jobs/5514304008 "Visa sponsorship: We do sponsor visas!") | Anthropic | San Francisco, CA | Dec 31 |
 | [Platform Engineer (Kubernetes)](https://jobs.ashbyhq.com/Clera/ca1bca04-699f-4d45-9ff2-772800890a48 "Visa sponsorship available") | Clera | San Francisco | Dec 31 |
 | [Member of Technical Staff, Computer Vision](https://jobs.ashbyhq.com/Clera/60320c53-234a-49d6-8a65-e5a3658c7872 "Visa sponsorship is available.") | Clera | San Francisco | Dec 31 |
 | [Founding Engineer, Recommender Systems](https://jobs.ashbyhq.com/Clera/0c8aef8f-4eef-4462-a11f-16fa9cd7bb47 "Visa sponsorship is available.") | Clera | San Francisco | Dec 31 |
-| [Senior Member of Technical Staff, Robotics](https://jobs.ashbyhq.com/Clera/9c82b64f-f249-4731-9ea4-2fb9da4b816a "Visa sponsorship and relocation support are available.") | Clera | San Francisco | Dec 31 |
 | [BE/BC General Cardiologist - Great Falls Clinic Silver Bow Cardiology](https://job-boards.greenhouse.io/greatfallshospital/jobs/4573585009 "H1B/J1 visa sponsorship available") | Great Falls Hospital | Great Falls, Montana, United States | Dec 31 |
 | [BE/BC Interventional Cardiologist - Great Falls Clinic Silver Bow Cardiology](https://job-boards.greenhouse.io/greatfallshospital/jobs/4573549009 "H1B/J1 visa sponsorship available") | Great Falls Hospital | Great Falls, Montana, United States | Dec 31 |
 | [BE/BC - Ophthalmologist Vitreoretinal Surgeon](https://job-boards.greenhouse.io/greatfallshospital/jobs/4573621009 "H1B/J1 visa sponsorship available") | Great Falls Hospital | Great Falls, Montana, United States | Dec 31 |
@@ -44,6 +44,7 @@ Each job comes straight from the company's own career page. Point at a job to se
 | [Product Engineer](https://jobs.ashbyhq.com/hud/efebb114-5ae0-4b19-b934-972e8fb8161f "Visa Sponsorship: We provide support for relocation and visas for strong full-time candidates to …") | HUD | San Francisco and 1 more | Dec 24 |
 | [Product Manager, Marketplace](https://jobs.ashbyhq.com/hud/c7910863-f102-46df-9adb-f70afed28820 "Visa Sponsorship: We provide support for relocation and visas for strong full-time candidates to …") | HUD | San Francisco and 1 more | Dec 24 |
 | [Product Manager, Platform](https://jobs.ashbyhq.com/hud/ed3cca5d-1662-4312-9756-8cb61d63d4cf "Visa Sponsorship: We provide support for relocation and visas for strong full-time candidates to …") | HUD | San Francisco and 1 more | Dec 24 |
+| [Bilingual Legal Intern (Mandarin)](https://apply.workable.com/j/08045A6FD9 "… the quality of service we provide to individuals and families navigating the immigration system.") | Law Offices of Sabrina Li | Dallas, Texas, United States and 2 more | Dec 24 |
 | [Enterprise Account Executive US Central (Remote US Central)](https://jobs.ashbyhq.com/n8n/5c5e6ff6-bca2-42fc-ba05-b69519d67bb9 "We can sponsor visas to Germany;") | n8n | Texas, United States and 2 more | Dec 24 |
 | [Supply Chain Management Trainee - Savannah GA](https://job-boards.greenhouse.io/yqn/jobs/4568790009 "Visa Sponsorship: Available for qualified candidates") | YQN | Pooler, Georgia, United States, Buford, Georgia, United States | Dec 24 |
 | [Director, Deal Desk & Quote-to-Cash](https://jobs.ashbyhq.com/aaru/bb6c592c-6f30-4ae7-8ee9-ad95e23047fe "… equity participation, we offer comprehensive medical, vision and dental coverage, visa sponsorship and relocation …") | Aaru | NYC | Dec 23 |
@@ -83,6 +84,7 @@ Each job comes straight from the company's own career page. Point at a job to se
 | [Member of Technical Staff - Security Engineer](https://jobs.ashbyhq.com/halluminate/cb25d12d-5467-4c35-b542-9d37702757a2 "Visa Sponsorship  ex H1B ") | Halluminate | San Francisco | Dec 17 |
 | [Account Executive - Digital Natives, US](https://jobs.ashbyhq.com/mistral.ai/3482aacf-a38f-4360-bc4d-b97e442e6167 "🌎 Visa sponsorship") | Mistral | New York and 1 more | Dec 17 |
 | [Warehouse Inventory Supervisor](https://job-boards.greenhouse.io/yqn/jobs/4558014009 "Working Visa sponsorship is available for qualified employees.") | YQN | Flanders, New Jersey | Dec 17 |
+| [Ophthalmology Physician Division Chief](https://apply.workable.com/j/241E83A688 "Visa sponsorship available – J-1 and H-1B candidates welcome to apply") | bassett-healthcare-network | Cooperstown, New York, United States | Dec 16 |
 | [Forward Deployed Engineer - Internship (NYC)](https://jobs.ashbyhq.com/scoreplay/d05be21e-391a-4025-a2dd-d69a6bd603a0 "Based in our New York office  we provide the VISA ") | ScorePlay | NYC | Dec 16 |
 | [Operations Lead](https://jobs.ashbyhq.com/voltai.careers/8b78ba2a-1c9d-49fd-9fd6-102653884333 "Visa sponsorship available.") | Voltai | Palo Alto Office | Dec 16 |
 | [Enterprise Program Manager](https://jobs.ashbyhq.com/voltai.careers/de936463-b997-47e2-b614-476548912201 "Visa sponsorship available.") | Voltai | Palo Alto Office | Dec 16 |
@@ -123,6 +125,7 @@ Each job comes straight from the company's own career page. Point at a job to se
 | [Senior Backend Engineer](https://jobs.ashbyhq.com/frec/f6babba4-8fbf-455b-867f-3b63e4cd37e9 "Visa sponsorship & immigration support") | Frec Markets, Inc. | San Francisco and 1 more | Dec 7 |
 | [Senior Infrastructure Engineer](https://jobs.ashbyhq.com/frec/20a5a99b-c8c3-4f04-a676-f1f7aa260df0 "Visa sponsorship & immigration support") | Frec Markets, Inc. | San Francisco and 1 more | Dec 7 |
 | [Senior Product Engineer](https://jobs.ashbyhq.com/frec/58ccfed3-f178-4b92-aec5-229253f1feed "Visa sponsorship & immigration support") | Frec Markets, Inc. | San Francisco and 1 more | Dec 7 |
+| [Hospitalist Physician](https://apply.workable.com/j/6AB1A28D24 "Visa Sponsorship Available") | bassett-healthcare-network | Little Falls, New York, United States and 2 more | Dec 4 |
 | [Lead Architect, AI & Agentic Platforms](https://jobs.lever.co/bounteous/fe0d924d-e980-4a37-ab1d-04a842770f89 "Bounteous is willing to sponsor eligible candidates for employment visas.") | Bounteous | United States | Dec 4 |
 | [Senior IT Systems Engineer](https://jobs.ashbyhq.com/david-ai/54e4f16a-87b0-4a8a-bbbc-8b3c7ddda623 "We sponsor international candidates across several visa types, including H-1B transfers, H-1B1, O-1, E-3, …") | David AI | San Francisco | Dec 4 |
 | [Staff Product Designer](https://jobs.ashbyhq.com/david-ai/65156cec-cca6-4014-ad91-c09b210e3f86 "We sponsor international candidates across several visa types, including H-1B transfers, H-1B1, O-1, E-3, …") | David AI | San Francisco | Dec 4 |
@@ -136,6 +139,7 @@ Each job comes straight from the company's own career page. Point at a job to se
 | [Research Manager, AIxBio](https://jobs.ashbyhq.com/cbai/5d9439ba-1baa-4dd6-9bf7-032f1d161c88 "H-1B and O-1 sponsorship available for eligible candidates.") | Cambridge Boston Alignment Initiative | Cambridge, Massachusetts | Dec 2 |
 | [Program Lead, AIxBio](https://jobs.ashbyhq.com/cbai/9fff8082-6d24-4d24-8e6c-a405cc2801b3 "H-1B and O-1 sponsorship available for eligible candidates.") | Cambridge Boston Alignment Initiative | Cambridge, Massachusetts | Dec 2 |
 | [Research Manager, AI Safety](https://jobs.ashbyhq.com/cbai/5c064a1e-c946-48af-a123-88d2ecd4c3c9 "H-1B and O-1 sponsorship available for eligible candidates.") | Cambridge Boston Alignment Initiative | Cambridge, Massachusetts | Dec 2 |
+| [Data Scientist (Entry Level) - LLMs for Fraud Detection](https://apply.workable.com/j/26662D53C4 "Visa sponsorship") | DataVisor | Mountain View, California, United States | Dec 2 |
 | [Senior Software Engineer - Machine Learning - Learned Autonomy Behavior](https://job-boards.greenhouse.io/latitude/jobs/8439533 "Visa sponsorship is available for this position.") | Latitude AI | Pittsburgh, PA, Palo Alto, CA, Detroit, MI, Remote | Dec 2 |
 | [Senior DevOps Engineer, Platform Infrastructure](https://jobs.ashbyhq.com/merciv/5c99f130-fe72-4927-af6a-2471c75a45e8 "Visa sponsorship available") | Merciv | New York City | Dec 2 |
 | [GTM Recruiter](https://jobs.ashbyhq.com/wispr-flow/6578a44a-257e-4f41-8540-e83514d0a9e6 "We sponsor H1B, O1, EB1, L1, STEM OPT, and more.") | Wispr Flow | San Francisco or New York | Dec 2 |
@@ -149,12 +153,16 @@ Each job comes straight from the company's own career page. Point at a job to se
 | [Accounting Operations Manager](https://jobs.ashbyhq.com/fal-ai/25ce9435-8823-470c-85fc-1d4ed69e5ee8 "We offer visa sponsorship and will help you relocate to San Francisco.") | fal | San Francisco | Nov 24 |
 | [Associate, US Immigration](https://jobs.ashbyhq.com/lighthousehq/8de7a80a-8b89-45d6-a266-1b4d2ae1a3e3 "We sponsor visas, obviously.") | Lighthouse | New York City and 1 more | Nov 23 |
 | [Performance Engineer, Load Testing](https://jobs.ashbyhq.com/litellm/88e821ac-6a98-446e-829e-2188c0e67f64 "We help with relocation and support H-1B transfers.") | LiteLLM | San Francisco | Nov 23 |
+| [Network Cable Maintenance Engineer, bilingual in Korean](https://apply.workable.com/j/C6BAD4CC6A "Comprehensive health insurance, 401K, PTO, Sick days, visa sponsorship available if required") | Cesna Recruitment | Austin, Texas, United States | Nov 20 |
+| [Creator Growth & Community Manager Bay Area, Hybrid](https://apply.workable.com/j/2B235FD916 "Visa: H-1B sponsorship available") | fuku | San Francisco, California, United States | Nov 20 |
 | [Data Scientist](https://jobs.ashbyhq.com/hammerhead-ai/b71956ba-1ede-41ae-9a63-0ae7aa9c4d3f "Visa sponsorship is available for this role.") | Hammerhead AI | Redwood City | Nov 20 |
 | [Senior HRBP](https://jobs.ashbyhq.com/weekend/3acce9ce-95a9-4eed-8a00-66beb3fe2400 "We offer visa support for eligible candidates, making relocating for the job smoother and …") | Weekend | San Francisco | Nov 20 |
 | [Loss of Control Lead (Frontier Safety)](https://jobs.ashbyhq.com/far.ai/944c8ddd-8dd6-4fa2-aa54-6e8ed4fd3c15 "We can sponsor US or Singapore visas.") | FAR.AI | Remote (US) | Nov 19 |
+| [Cardiology Physician (Non-Invasive) Northern Region](https://apply.workable.com/j/22B918CC97 "Visa Sponsorship Available - J-1 and H-1B candidates welcome to apply") | bassett-healthcare-network | Little Falls, New York, United States | Nov 18 |
 | [Endodontist Opening](https://job-boards.greenhouse.io/specialty1/jobs/4730674006 "Relocation & Visa Sponsorship: Relocation assistance and visa sponsorship are available for eligible candidates.") | Specialty1 Partners | Wichita, Kansas, United States | Nov 18 |
 | [Customer Success Manager](https://jobs.ashbyhq.com/Zania/378602b7-158d-4a7a-8d6f-5e4efc4dbb8a "Relocation and immigration support") | Zania | Palo Alto, CA | Nov 18 |
 | [Staff Product Designer](https://jobs.ashbyhq.com/Zania/73b59cb0-e352-4550-a4dd-440878a1eae4 "Relocation and immigration support") | Zania | Palo Alto, CA | Nov 18 |
+| [Family Medicine Physician - FoxCare (Oneonta, NY)](https://apply.workable.com/j/02411E71A0 "Visa Sponsorship Available - J-1 and H-1B candidates welcome to apply") | bassett-healthcare-network | Oneonta, New York, United States | Nov 17 |
 | [Research Management Lead](https://jobs.ashbyhq.com/cbai/11783117-d0d5-48da-837f-dba203fab4f6 "H-1B and O-1 visa sponsorship is available for eligible candidates.") | Cambridge Boston Alignment Initiative | Cambridge, Massachusetts | Nov 17 |
 | [Senior Embedded Software Engineer (C++) - Hardware Safety](https://job-boards.greenhouse.io/latitude/jobs/8395533 "Visa sponsorship is available for this position.") | Latitude AI | Pittsburgh, PA, Palo Alto, CA, Detroit, MI, Remote | Nov 17 |
 | [Strategic Finance Associate](https://jobs.ashbyhq.com/ResolveAI/319dd173-38d2-4b02-bfce-78c7d9289aa4 "Visa sponsorship and immigration support") | ResolveAI | San Francisco | Nov 17 |
@@ -162,12 +170,17 @@ Each job comes straight from the company's own career page. Point at a job to se
 | [Material Informatics Lead](https://jobs.ashbyhq.com/solcoa/7fe93faf-c611-4139-8fa9-dff85b3d9a67 "Visa sponsorship available if needed.") | Solcoa Industries | Alameda, California | Nov 17 |
 | [Customer Success Lead](https://jobs.ashbyhq.com/solcoa/74964c71-a96a-42bb-9628-d9438b1fbc82 "Visa sponsorship available if needed.") | Solcoa Industries | Alameda, California | Nov 17 |
 | [Technical Engineering Lead](https://jobs.ashbyhq.com/solcoa/3a29db0c-ad39-46bc-85af-e04f28e1fec4 "Visa sponsorship available if needed.") | Solcoa Industries | Alameda, California | Nov 17 |
+| [Critical Care Intensivist - 7 On/7 Off - Dothan, AL](https://apply.workable.com/j/721197F760 "Dothan, AL  7 On/7 Off  Visa Support Available") | commonwealth-medical-services | Dothan, Alabama, United States | Nov 16 |
+| [General Neurologist - Outpatient, 4-Day Workweek - Dothan, AL](https://apply.workable.com/j/2A95F4DAD9 "Dothan, AL  Visa Support Available  Practicing Physicians and 2027 Graduates Welcome") | commonwealth-medical-services | Dothan, Alabama, United States | Nov 16 |
+| [Hematology/Oncology Physician - Practicing or 2027 Fellows - Dothan, AL](https://apply.workable.com/j/3CCE402209 "Dothan, AL  Visa Support Available  Practicing Physicians and 2027 Graduates Welcome") | commonwealth-medical-services | Dothan, Alabama, United States | Nov 16 |
+| [Neuroendovascular Surgeon (Neurology-Trained) - Dothan, AL](https://apply.workable.com/j/27293A1E35 "Dothan, AL  Visa Support Available  Practicing Physicians and 2027 Graduates Welcome") | commonwealth-medical-services | Dothan, Alabama, United States | Nov 16 |
 | [Founding Forward Deployed Engineer (FDE)](https://jobs.ashbyhq.com/goaly/ab5ced25-f374-47f4-910e-d9e0bb9f1616 "Visa sponsorship: H-1B and OPT/CPT support available, with immigration counsel.") | Goaly | Palo Alto, CA, USA | Nov 16 |
 | [Senior Software Engineer (C++) - Sensor Pipelines](https://job-boards.greenhouse.io/latitude/jobs/8393140 "Visa sponsorship is available for this position.") | Latitude AI | Pittsburgh, PA, Palo Alto, CA, Detroit, MI | Nov 16 |
 | [Growth and Strategy Associate (SDR)](https://jobs.ashbyhq.com/ResolveAI/3679a3be-0b72-40a2-9926-9e5696d7cc4f "Visa Sponsorship & Immigration Support") | ResolveAI | San Francisco | Nov 14 |
 | [Platform Engineer](https://jobs.ashbyhq.com/conduct/8a5dc6ca-d716-4805-90b9-25fe0cfcfa05 "… & New York, wherever they come from  we sponsor visas and provide relocation support! .") | Conduct | NYC, US | Nov 13 |
 | [Developer Relations Engineer](https://jobs.ashbyhq.com/PrimeIntellect/330bae2f-2f9c-4beb-8cf6-322baa997e55 "Full visa sponsorship and relocation support.") | Prime Intellect | San Francisco | Nov 12 |
 | [Account Executive, AI Native](https://jobs.ashbyhq.com/wafer/d49a9f54-a0ee-4cae-9504-1d292a6d407c "Visa sponsorship available.") | Wafer | San Francisco | Nov 12 |
+| [Associate Recruitment Consultant (Bilingual Korean, Chinese and Japanese)](https://apply.workable.com/j/D1B8C42D6B "Work visa sponsorship available") | Cesna Recruitment | Englewood Cliffs, New Jersey, United States | Nov 11 |
 | [Member of Business Staff, GTM (ex-VC)](https://jobs.ashbyhq.com/hopper-inference/8c2d6640-10f0-4ac7-b970-3637363b0313 "Relocation and visa sponsorship support.") | Hopper | San Francisco | Nov 11 |
 | [Graduate Floor Trader 2027](https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8352763 "Visa sponsorship is available for selected roles, please see our FAQ page for details") | Maven | Chicago | Nov 11 |
 | [Graduate Floor Trader 2027](https://job-boards.greenhouse.io/emergingtalent/jobs/8352764 "Visa sponsorship is available for selected roles, please see our FAQ page for details") | Maven - Emerging Talent | Chicago | Nov 11 |
@@ -199,33 +212,28 @@ Each job comes straight from the company's own career page. Point at a job to se
 | [Senior Cloud Engineer](https://jobs.ashbyhq.com/rapdev/6788b83c-936e-4316-b8b7-9b6408a39721 "Visa Sponsorship") | RapDev | Boston | Oct 30 |
 | [Software Engineer, Security](https://jobs.ashbyhq.com/exa/c4081592-fa8c-4fed-9041-70c62feee157 "We're happy to sponsor international candidates  eg, STEM OPT, OPT, H1B, O1, TN .") | Exa | San Francisco, California | Oct 29 |
 | [Solutions Architect, SF](https://jobs.ashbyhq.com/exa/0059f617-4744-4a47-b4dd-0a63065864a8 "We're happy to sponsor international candidates  eg, STEM OPT, OPT, H1B, O1, TN .") | Exa | San Francisco, California | Oct 29 |
-| [Head of AI](https://jobs.ashbyhq.com/poesis/15e888bf-5c67-43b2-9b87-e043eead393a "continuing work visa sponsorship available for full-time employees.") | Poesis | Menlo Park | Oct 29 |
-| [Member of Technical Staff \| Data Engineering, Finance](https://jobs.ashbyhq.com/poesis/75d3e370-e29e-4118-a193-9a1812f07d06 "continuing work visa sponsorship available for full-time employees.") | Poesis | Menlo Park | Oct 29 |
-| [Founding Product Designer](https://jobs.ashbyhq.com/themuralgroup/57683054-3325-4d9f-b0f6-30b9f2f5ed1b "Visa sponsorship available.") | Mural Group | New York, NY | Oct 28 |
-| [Senior Software Engineer, Fintech Products](https://jobs.ashbyhq.com/themuralgroup/c7ab03f0-4782-4fa2-920b-0d0b253ebeef "Visa sponsorship available  H-1B transfers preferred .") | Mural Group | New York, NY | Oct 28 |
-| [Member of Technical Staff — Product Engineer](https://job-boards.greenhouse.io/nuancelabs/jobs/4470870009 "Visa sponsorship: We sponsor visas  O-1, H-1B, green card, etc  from day one.") | Nuance Labs | Seattle, Washington | Oct 28 |
-| [VP of GRC](https://jobs.ashbyhq.com/Zania/121a71da-1179-42da-8764-bde725a60942 "Relocation and immigration support") | Zania | Palo Alto, CA | Oct 28 |
-| [Computer Vision Software Engineer](https://jobs.ashbyhq.com/Fab2/d9edb922-6cae-4e65-9b20-ba452f3e2edf "Visa Sponsorship") | Fab2 | Austin | Oct 27 |
-| [Research Internship, Open Ecosystem](https://job-boards.greenhouse.io/thealleninstitute/jobs/8319350 "Our pay is competitive, and visa sponsorship is available.") | The Allen Institute for Artificial Intelligence | Seattle, WA | Oct 26 |
-| [Site Operations & Construction Manager](https://jobs.ashbyhq.com/Fab2/8d687352-1a31-48cc-8a28-2e00c8eaf445 "Visa Sponsorship") | Fab2 | Austin | Oct 25 |
-| [Business Operations Associate](https://job-boards.greenhouse.io/nuancelabs/jobs/4462754009 "Visa sponsorship: We sponsor visas  O-1, H-1B, green card, etc  from day one.") | Nuance Labs | Seattle, WA | Oct 21 |
-| [Founding Legal](https://jobs.ashbyhq.com/typesafe-ai/a3b111f5-fd58-4537-8dd4-334d6da4438c "Visa sponsorship") | TypeSafe AI | San Francisco Office | Oct 21 |
-| [Member of Technical Staff (ML)](https://jobs.ashbyhq.com/solstice/cbb53fec-7c20-40ff-a903-0c31994fdf5b "Visa sponsorship for O-1, H-1B, and TN visas") | Solstice | New York City | Oct 20 |
-| [Research Internship, Robotics](https://job-boards.greenhouse.io/thealleninstitute/jobs/8293641 "Pay is competitive, and visa sponsorship is available.") | The Allen Institute for Artificial Intelligence | Seattle, WA | Oct 19 |
 
-[All 1,668 in the United States](countries/united-states.md)
+[All 1,745 in the United States](countries/united-states.md)
 
 ## Files
 
 - [jobs.csv](jobs.csv), for Excel and Google Sheets
-- [companies.csv](companies.csv), the 197 companies, with their career pages
+- [companies.csv](companies.csv), the 260 companies, with their career pages
 - [jobs.json](jobs.json), for your own app
 
 ## How it works
 
-Once a day, [a script](https://github.com/listapal/public-job-board-apis/tree/main/daily) reads the public job feeds of 9,800 companies on Greenhouse, Ashby and Lever. A job is listed only when its ad clearly offers a visa. Ads that say no, maybe or "case by case" are left out, and so are ads that don't mention it. Jobs leave the list when the company closes them.
+Once a day, [a script](https://github.com/listapal/public-job-board-apis/tree/main/daily) reads the public job feeds of 20,662 companies on Greenhouse, Ashby, Lever, Workable, Recruitee, Personio, Teamtailor and Pinpoint. A job is listed only when its ad clearly offers a visa. Ads that say no, maybe or "case by case" are left out, and so are ads that don't mention it. Jobs leave the list when the company closes them.
 
 A company can change its mind, so read the ad before you apply. Found a mistake? [Open an issue](../../issues) with the link to the job.
+
+## Ask your AI assistant
+
+Add this free connector to Claude, ChatGPT, Cursor or VS Code, then ask for the jobs you want. No key or sign-in.
+
+```
+https://listapal.pages.dev/mcp/visa-jobs
+```
 
 ## Search more jobs
 

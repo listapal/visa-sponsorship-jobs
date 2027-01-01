@@ -1,6 +1,6 @@
 # Visa sponsorship jobs in Denmark
 
-36 open jobs, newest first. Updated Jan 1, 2027.
+38 open jobs, newest first. Updated Jan 1, 2027.
 
 | Job | Company | Place | Posted |
 |---|---|---|---|
@@ -40,5 +40,7 @@
 | [Senior Product Manager (Enterprise)](https://jobs.ashbyhq.com/n8n/bcf96878-d41a-479d-b506-7753356077c4 "We can sponsor visas to Germany;") | n8n | Denmark | Oct 22 |
 | [Senior Product Manager - Core Platform (Engine, Scale & Reliability)](https://jobs.ashbyhq.com/n8n/d418f8fb-b2f2-405e-8f22-db73dcf4e8b4 "We can sponsor visas to Germany;") | n8n | Denmark | Oct 22 |
 | [Senior Product Manager (Licensing & Billing)](https://jobs.ashbyhq.com/n8n/163162f1-9873-45b4-932e-aff27beea78a "We can sponsor visas to Germany;") | n8n | Denmark | Oct 22 |
+| [Software Engineer, Energy Billing](https://careers.reel.energy/jobs/8376432-software-engineer-energy-billing "… note that we're only able to support relocation with an existing EU work visa …") | Reel | København, Denmark | Sep 14 |
+| [Senior Software Engineer, Analytics Platform](https://careers.reel.energy/jobs/8376405-senior-software-engineer-analytics-platform "… note that we're only able to support relocation with an existing EU work visa …") | Reel | København, Denmark | Sep 14 |
 
 [All countries](../README.md)

@@ -1,10 +1,11 @@
 # Visa sponsorship jobs in Serbia
 
-27 open jobs, newest first. Updated Jan 1, 2027.
+31 open jobs, newest first. Updated Jan 1, 2027.
 
 | Job | Company | Place | Posted |
 |---|---|---|---|
 | [Senior Legal Counsel, Product](https://jobs.ashbyhq.com/n8n/cc7a3cf6-44ea-4a49-9a0b-f929dea2a0d7 "We can sponsor visas to Germany;") | n8n | Serbia | Dec 29 |
+| [Senior Product Builder](https://vivid.jobs.personio.de/job/2955632 "We support relocation to Cyprus  visa, package  when needed.") | Vivid Money GmbH | Serbia | Dec 29 |
 | [GTM Strategy & Operations Manager, Post-Sales](https://jobs.ashbyhq.com/n8n/9f0b9aa8-d6d2-4284-b09a-440300db797b "We can sponsor visas to Germany;") | n8n | Serbia | Dec 28 |
 | [GTM Strategy & Operations Manager, EMEA](https://jobs.ashbyhq.com/n8n/a507eaef-98fd-4798-b233-5260eadd57e9 "We can sponsor visas to Germany;") | n8n | Serbia | Dec 28 |
 | [Senior Customer Success Manager - French speaking (Remote)](https://jobs.ashbyhq.com/n8n/a443f3d2-a2e6-4cb6-a443-3e8bcf447776 "We can sponsor visas to Germany;") | n8n | Serbia | Dec 28 |
@@ -21,6 +22,8 @@
 | [GTM Engineer](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d "We can sponsor visas to Germany;") | n8n | Serbia | Nov 30 |
 | [Digital Programs and Webinar Manager](https://jobs.ashbyhq.com/n8n/6f3802ee-d01f-4009-8076-12e266d49ccf "We can sponsor visas to Germany;") | n8n | Serbia | Nov 30 |
 | [Senior Solutions Engineer (Remote Europe)](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725 "We can sponsor visas to Germany;") | n8n | Serbia | Nov 26 |
+| [Database Reliability Engineer (Remote)](https://apply.workable.com/j/92B5CBD76C "Visa and work permit support if required") | FP Markets | Serbia | Nov 24 |
+| [Site Reliability Engineer](https://apply.workable.com/j/AE780D0EA2 "Visa and work permit support if required") | FP Markets | Serbia | Nov 24 |
 | [Senior Customer Success Manager - German Speaking (Remote)](https://jobs.ashbyhq.com/n8n/42792a93-7090-40b1-a2fe-632ad230c08c "We can sponsor visas to Germany;") | n8n | Serbia | Nov 23 |
 | [Head of Global Enterprise Renewals (EMEA - Remote)](https://jobs.ashbyhq.com/n8n/3d7b16dc-f9c2-4d3e-bac5-83abc21d8b48 "We can sponsor visas to Germany;") | n8n | Serbia | Nov 19 |
 | [Forward Deployed Engineer - EMEA](https://jobs.ashbyhq.com/n8n/c9fc97fa-a473-4133-b3cb-502785649ecd "We can sponsor visas to Germany;") | n8n | Serbia | Nov 16 |
@@ -31,5 +34,6 @@
 | [Senior Product Manager - Core Platform (Engine, Scale & Reliability)](https://jobs.ashbyhq.com/n8n/d418f8fb-b2f2-405e-8f22-db73dcf4e8b4 "We can sponsor visas to Germany;") | n8n | Serbia | Oct 22 |
 | [Senior Product Manager (Licensing & Billing)](https://jobs.ashbyhq.com/n8n/163162f1-9873-45b4-932e-aff27beea78a "We can sponsor visas to Germany;") | n8n | Serbia | Oct 22 |
 | [Internal Context Engineer](https://jobs.ashbyhq.com/n8n/d16d63fa-2198-4bde-8b00-b8bf30f19644 "We can sponsor visas to Germany;") | n8n | Serbia | Oct 13 |
+| [Security Engineer (Hybrid or Remote)](https://vivid.jobs.personio.de/job/2818897 "We support relocation to Cyprus  visa, package  when needed.") | Vivid Money GmbH | Serbia | Sep 29 |
 
 [All countries](../README.md)

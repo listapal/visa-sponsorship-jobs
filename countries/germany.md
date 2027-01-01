@@ -1,10 +1,11 @@
 # Visa sponsorship jobs in Germany
 
-86 open jobs, newest first. Updated Jan 1, 2027. This page shows 84, and [the files](../README.md#files) have all of them.
+95 open jobs, newest first. Updated Jan 1, 2027. This page shows 93, and [the files](../README.md#files) have all of them.
 
 | Job | Company | Place | Posted |
 |---|---|---|---|
 | [Senior Legal Counsel, Product](https://jobs.ashbyhq.com/n8n/cc7a3cf6-44ea-4a49-9a0b-f929dea2a0d7 "We can sponsor visas to Germany;") | n8n | Germany | Dec 29 |
+| [Senior Product Builder](https://vivid.jobs.personio.de/job/2955632 "We support relocation to Cyprus  visa, package  when needed.") | Vivid Money GmbH | Berlin and 1 more | Dec 29 |
 | [GTM Strategy & Operations Manager, Post-Sales](https://jobs.ashbyhq.com/n8n/9f0b9aa8-d6d2-4284-b09a-440300db797b "We can sponsor visas to Germany;") | n8n | Berlin, Germany and 1 more | Dec 28 |
 | [GTM Strategy & Operations Manager, EMEA](https://jobs.ashbyhq.com/n8n/a507eaef-98fd-4798-b233-5260eadd57e9 "We can sponsor visas to Germany;") | n8n | Germany | Dec 28 |
 | [Senior Customer Success Manager - French speaking (Remote)](https://jobs.ashbyhq.com/n8n/a443f3d2-a2e6-4cb6-a443-3e8bcf447776 "We can sponsor visas to Germany;") | n8n | Germany | Dec 28 |
@@ -62,6 +63,7 @@
 | [Graduate AI Transformation Lead](https://jobs.ashbyhq.com/Resonance/cd236562-8915-4388-ac06-24e3a8409806 "We can sponsor visas for eligible candidates.") | Resonance | Berlin | Nov 3 |
 | [Mid-Market Account Executive DACH](https://jobs.ashbyhq.com/n8n/019b16a4-cd72-4edf-89ca-5d05051a635b "We sponsor visas for Germany;") | n8n | Germany | Oct 30 |
 | [Enterprise Account Executive, Major Accounts (DACH - Remote Europe)](https://jobs.ashbyhq.com/n8n/6a343c1a-029e-420b-93f3-c4b547780629 "We sponsor visas for Germany;") | n8n | Germany | Oct 30 |
+| [Senior E-Commerce Store Manager (m/f/d)](https://tp-link-gmbh.jobs.personio.de/job/2867589 "Visa Sponsorship for Germany") | TP-Link Deutschland GmbH | 01 Germany - Düsseldorf Office | Oct 29 |
 | [Customer Success Programs & Enablement Manager](https://jobs.ashbyhq.com/n8n/85792d42-b352-4b43-bf54-0945206c319f "We can sponsor visas to Germany;") | n8n | Germany | Oct 28 |
 | [Senior Product Manager (Enterprise)](https://jobs.ashbyhq.com/n8n/bcf96878-d41a-479d-b506-7753356077c4 "We can sponsor visas to Germany;") | n8n | Germany | Oct 22 |
 | [Senior Product Manager - Core Platform (Engine, Scale & Reliability)](https://jobs.ashbyhq.com/n8n/d418f8fb-b2f2-405e-8f22-db73dcf4e8b4 "We can sponsor visas to Germany;") | n8n | Germany | Oct 22 |
@@ -70,6 +72,7 @@
 | [Applied Researcher - Scientific AI](https://jobs.ashbyhq.com/PrimeIntellect/7f41cc90-9bf1-49a8-9285-3838033e627d "Visa Sponsorship & relocation support") | Prime Intellect | Berlin | Oct 19 |
 | [Internal Context Engineer](https://jobs.ashbyhq.com/n8n/d16d63fa-2198-4bde-8b00-b8bf30f19644 "We can sponsor visas to Germany;") | n8n | Germany | Oct 13 |
 | [Enterprise Account Executive - CEE](https://job-boards.greenhouse.io/anthropic/jobs/5449831008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Munich, Germany | Oct 12 |
+| [E-Commerce Management Trainee (m/f/d)](https://tp-link-gmbh.jobs.personio.de/job/2830878 "Visa Sponsorship for Germany") | TP-Link Deutschland GmbH | Düsseldorf | Oct 6 |
 | [Software Engineer SLAM (F/M/D)](https://job-boards.eu.greenhouse.io/navvis/jobs/4840884101 "We offer full visa and relocation support for international candidates") | NavVis | Munich Hybrid (NavVis GmbH) | Sep 28 |
 | [Enterprise Account Executive, Public Sector, DACH](https://job-boards.greenhouse.io/anthropic/jobs/5426621008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Munich, Germany | Sep 17 |
 | [Senior Linux Platform Engineer (F/M/D)](https://job-boards.eu.greenhouse.io/navvis/jobs/4943654101 "We offer full visa and relocation support for international candidates") | NavVis | Munich Onsite (NavVis GmbH) | Aug 11 |
@@ -78,15 +81,21 @@
 | [Lead Machine Learning Engineer - Geometric Spatial AI (F/M/D)](https://job-boards.eu.greenhouse.io/navvis/jobs/4931997101 "We offer full visa and relocation support for international candidates") | NavVis | Munich Hybrid (NavVis GmbH) | Jul 24 |
 | [Strategic Partner Lead, SAP](https://jobs.ashbyhq.com/mistral.ai/8cff0296-3d73-49e8-b24e-507e10f35853 "🌎 Visa sponsorship") | Mistral | Munich | Jul 10 |
 | [Account Executive, Enterprise, DACH](https://jobs.ashbyhq.com/mistral.ai/e8c11635-0cdc-40f9-94f7-3ca43344f3c9 "🌎 Visa sponsorship") | Mistral | Munich | Jul 10 |
+| [Quantum Hardware Engineer - Optical Systems](https://planqc-gmbh.jobs.personio.de/job/2707918 "Relocation and visa support.") | PlanQC GmbH | Garching b. München (DE) | Jul 10 |
+| [Quantum Integration Engineer](https://planqc-gmbh.jobs.personio.de/job/2707759 "Relocation and visa support.") | PlanQC GmbH | Garching b. München (DE) | Jul 10 |
 | [Team Lead / Manager Production (F/M/D)](https://job-boards.eu.greenhouse.io/navvis/jobs/4908211101 "We offer full visa and relocation support for international candidates") | NavVis | Munich Onsite (NavVis GmbH) | Jul 1 |
+| [Experimental AMO Physicist](https://planqc-gmbh.jobs.personio.de/job/2694025 "Relocation and visa support.") | PlanQC GmbH | Garching b. München (DE) | Jul 1 |
+| [Senior Experimental AMO Physicist](https://planqc-gmbh.jobs.personio.de/job/2694817 "Relocation and visa support.") | PlanQC GmbH | Garching b. München (DE) | Jul 1 |
 | [Calibration Engineer (F/M/D)](https://job-boards.eu.greenhouse.io/navvis/jobs/4904613101 "We offer full visa and relocation support for international candidates") | NavVis | Munich Onsite (NavVis GmbH) | Jun 25 |
 | [Enterprise Account Executive, Digital Native Business - Munich](https://job-boards.greenhouse.io/anthropic/jobs/5227904008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Munich, Germany | Jun 8 |
 | [Applied AI Architect, Digital Natives Business](https://job-boards.greenhouse.io/anthropic/jobs/5226862008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Munich, Germany | May 21 |
+| [Quantum Error Correction Engineer](https://planqc-gmbh.jobs.personio.de/job/2623985 "Relocation and visa support.") | PlanQC GmbH | Garching b. München (DE) | May 5 |
 | [Initiative Application (m/f/x)](https://jobs.lever.co/finn/bfd90e52-d6f5-4276-a8f9-244f2556da2a "Visa and relocation support for you and your family.") | FINN | Munich | Apr 28 |
 | [Senior Software Engineer Android (Kotlin) (F/M/D)](https://job-boards.eu.greenhouse.io/navvis/jobs/4835172101 "We offer full visa and relocation support for international candidates") | NavVis | Munich Hybrid (NavVis GmbH) | Apr 27 |
 | [Founding Engineer – SF Hackerhouse (Visa sponsored; $3M pre-seed)](https://jobs.ashbyhq.com/Clera/fa90ac80-ea24-4d2e-abdf-87233e831900 "We’ll fly you out, cover your visa sponsorship, and bring you directly into the …") | Clera | Munich and 3 more | Mar 23 |
 | [Senior Software Engineer, 3D Perception (C++ and Python) (F/M/D)](https://job-boards.eu.greenhouse.io/navvis/jobs/4809045101 "We offer full visa and relocation support for international candidates") | NavVis | Munich Onsite (NavVis GmbH) | Mar 16 |
 | [Senior Cloud Software Engineer (Python & AWS) (F/M/D)](https://job-boards.eu.greenhouse.io/navvis/jobs/4723895101 "We offer full visa and relocation support for international candidates") | NavVis | Munich Hybrid (NavVis GmbH) | Dec 12, 2025 |
 | [Senior Security Engineer (F/M/D)](https://job-boards.eu.greenhouse.io/navvis/jobs/4714167101 "We offer full visa and relocation support for international candidates") | NavVis | Munich Hybrid (NavVis GmbH) | Dec 10, 2025 |
+| [Senior Data Scientist (f/m/d)](https://pair.jobs.personio.de/job/2045833 "We offer visa sponsorship") | PAIR Finance GmbH | Berlin (Hybrid) | Apr 4, 2025 |
 
 [All countries](../README.md)
