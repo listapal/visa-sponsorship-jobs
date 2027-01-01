@@ -1,6 +1,6 @@
 # Visa sponsorship jobs in Germany
 
-95 open jobs, newest first. Updated Jan 1, 2027. This page shows 93, and [the files](../README.md#files) have all of them.
+96 open jobs, newest first. Updated Jan 1, 2027. This page shows 94, and [the files](../README.md#files) have all of them.
 
 | Job | Company | Place | Posted |
 |---|---|---|---|
@@ -97,5 +97,6 @@
 | [Senior Cloud Software Engineer (Python & AWS) (F/M/D)](https://job-boards.eu.greenhouse.io/navvis/jobs/4723895101 "We offer full visa and relocation support for international candidates") | NavVis | Munich Hybrid (NavVis GmbH) | Dec 12, 2025 |
 | [Senior Security Engineer (F/M/D)](https://job-boards.eu.greenhouse.io/navvis/jobs/4714167101 "We offer full visa and relocation support for international candidates") | NavVis | Munich Hybrid (NavVis GmbH) | Dec 10, 2025 |
 | [Senior Data Scientist (f/m/d)](https://pair.jobs.personio.de/job/2045833 "We offer visa sponsorship") | PAIR Finance GmbH | Berlin (Hybrid) | Apr 4, 2025 |
+| [Speculative Application (w/m/d) Opinion Tech](https://civey-gmbh.jobs.personio.de/job/222568 "Visa support: We support our candidates throughout the whole visa process.") | Civey GmbH | Berlin | Jun 10, 2020 |
 
 [All countries](../README.md)

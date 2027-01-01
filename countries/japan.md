@@ -4,7 +4,7 @@
 
 | Job | Company | Place | Posted |
 |---|---|---|---|
-| [Product Security Engineer](https://apply.workable.com/j/607B9E828B "Visa sponsorship") | rapyuta-robotics | Koto City, Tokyo, Japan | Dec 30 |
+| [Product Security Engineer](https://apply.workable.com/j/607B9E828B "Visa sponsorship") | Rapyuta Robotics | Koto City, Tokyo, Japan | Dec 30 |
 | [Software Engineer, Data Platform](https://apply.workable.com/j/D590D9D956 "Visa sponsorship and overseas relocation support available for eligible candidates") | SmartNews | Shibuya, Tokyo, Japan | Dec 29 |
 | [Commercial Counsel, Japan](https://job-boards.greenhouse.io/anthropic/jobs/5519906008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Tokyo, Japan | Dec 26 |
 | [Account Manager / Account Executive, APAC Ads Business](https://apply.workable.com/j/664242377E "Visa sponsorship and overseas relocation support available for eligible candidates") | SmartNews | Shibuya, Tokyo, Japan | Dec 23 |
@@ -23,15 +23,15 @@
 | [Manager, Account Executive](https://job-boards.greenhouse.io/anthropic/jobs/5474013008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Tokyo, Japan | Nov 19 |
 | [Partner Account Manager, Systems Integrators](https://job-boards.greenhouse.io/anthropic/jobs/5391203008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Tokyo, Japan | Nov 12 |
 | [Partnerships Enablement Specialist, Japan](https://job-boards.greenhouse.io/anthropic/jobs/5458159008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Tokyo, Japan | Nov 11 |
-| [Senior Software Engineer - Robotic Arm Systems](https://apply.workable.com/j/CE691CF2B2 "Visa sponsorship") | rapyuta-robotics | Koto City, Tokyo, Japan | Nov 11 |
-| [Senior Software Engineer - Robotics Perception](https://apply.workable.com/j/5C63CFFE56 "Visa sponsorship") | rapyuta-robotics | Koto City, Tokyo, Japan | Nov 11 |
+| [Senior Software Engineer - Robotic Arm Systems](https://apply.workable.com/j/CE691CF2B2 "Visa sponsorship") | Rapyuta Robotics | Koto City, Tokyo, Japan | Nov 11 |
+| [Senior Software Engineer - Robotics Perception](https://apply.workable.com/j/5C63CFFE56 "Visa sponsorship") | Rapyuta Robotics | Koto City, Tokyo, Japan | Nov 11 |
 | [Enterprise Account Executive](https://job-boards.greenhouse.io/anthropic/jobs/5477774008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Tokyo, Japan | Nov 10 |
-| [Engineering Manager - Warehouse Execution](https://apply.workable.com/j/E40553C9CF "Visa sponsorship") | rapyuta-robotics | Koto City, Tokyo, Japan | Oct 29 |
+| [Engineering Manager - Warehouse Execution](https://apply.workable.com/j/E40553C9CF "Visa sponsorship") | Rapyuta Robotics | Koto City, Tokyo, Japan | Oct 29 |
 | [Technical Support Engineer (Bilingual English/Japanese)](https://job-boards.greenhouse.io/verkada/jobs/5269983007 "We do sponsor and take over sponsorship of employment visas for this role.") | Verkada | Tokyo, Japan | Oct 23 |
 | [Regional Research Economist, Economic Research](https://job-boards.greenhouse.io/anthropic/jobs/5460519008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Tokyo, Japan | Oct 22 |
-| [Senior Electronics Engineer - Robotics](https://apply.workable.com/j/2C27D4ED5C "Visa sponsorship") | rapyuta-robotics | Tokyo, Tokyo, Japan | Oct 22 |
+| [Senior Electronics Engineer - Robotics](https://apply.workable.com/j/2C27D4ED5C "Visa sponsorship") | Rapyuta Robotics | Tokyo, Tokyo, Japan | Oct 22 |
 | [Customer Success Manager](https://job-boards.greenhouse.io/anthropic/jobs/5451376008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Tokyo, Japan | Oct 21 |
-| [IT Security & Compliance Lead](https://apply.workable.com/j/21E5E580E6 "VISA application support") | rapyuta-robotics | Koto City, Tokyo, Japan | Oct 8 |
+| [IT Security & Compliance Lead](https://apply.workable.com/j/21E5E580E6 "VISA application support") | Rapyuta Robotics | Koto City, Tokyo, Japan | Oct 8 |
 | [2027 Trading and Research Summer Internship (Tokyo)](https://apply.workable.com/j/41570BAEFB "Visa support") | Capula | Tokyo, Tokyo, Japan | Oct 6 |
 | [Applied AI Architects, Partner](https://job-boards.greenhouse.io/anthropic/jobs/5439499008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Tokyo, Japan | Sep 30 |
 | [Recruiter, Go-To-Market (GTM)](https://job-boards.greenhouse.io/anthropic/jobs/5433950008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Tokyo, Japan | Sep 28 |
@@ -42,7 +42,7 @@
 | [Class of 2028, 28卒対象 / UI/UX Designer(Internship)- Mercari Group](https://apply.workable.com/j/DBA3561ADB "For those who live overseas, we will provide Visa support and accommodation arrangements.") | Mercari, inc. | Minato City, Tokyo, Japan | May 13 |
 | [Class of 2028 / Security Engineer Internship- Mercari Group](https://apply.workable.com/j/50B095B785 "For those who live overseas, we will provide Visa support and accommodation arrangements.") | Mercari, inc. | Minato City, Tokyo, Japan | Apr 27 |
 | [Class of 2028, 28卒対象 / Software Engineer Internship - Mercari Group](https://apply.workable.com/j/EC5A1078C4 "For those who live overseas, we will provide Visa support and accommodation arrangements.") | Mercari, inc. | Minato City, Tokyo, Japan | Feb 20, 2026 |
-| [Product Manager - ASRS (Automated Storage & Retrieval System)](https://apply.workable.com/j/6CE68C228E "VISA application support") | rapyuta-robotics | Koto City, Tokyo, Japan | Feb 16, 2026 |
+| [Product Manager - ASRS (Automated Storage & Retrieval System)](https://apply.workable.com/j/6CE68C228E "VISA application support") | Rapyuta Robotics | Koto City, Tokyo, Japan | Feb 16, 2026 |
 | [Customer Support Executive ( Native Japanese / JLPT N1 Speaker)](https://apply.workable.com/j/FB40EEB840 "Open to all nationalities  visa sponsorship available ") | Two95 International Inc. | Yokohama, Kanagawa, Japan and 1 more | Jan 22, 2026 |
 | [Japanese Customer Support Executive ( Native Japanese / JLPT N1 Speaker)k](https://apply.workable.com/j/D144A37F32 "Open to all nationalities  visa sponsorship available ") | Two95 International Inc. | Chuo City, Tokyo, Japan | Oct 8, 2025 |
 | [4-year University Degree Required - Children's English Teacher in Japan](https://job-boards.greenhouse.io/amity/jobs/7049588002 "Visa sponsorship") | Amity | Japan | Dec 2, 2023 |

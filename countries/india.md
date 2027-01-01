@@ -1,6 +1,6 @@
 # Visa sponsorship jobs in India
 
-14 open jobs, newest first. Updated Jan 1, 2027.
+13 open jobs, newest first. Updated Jan 1, 2027.
 
 | Job | Company | Place | Posted |
 |---|---|---|---|
@@ -15,7 +15,6 @@
 | [Applied AI Architect ( Global Customers)](https://job-boards.greenhouse.io/anthropic/jobs/5461252008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Bangalore, India | Nov 3 |
 | [Regional Research Economist, Economic Research](https://job-boards.greenhouse.io/anthropic/jobs/5460519008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Bangalore, India | Oct 22 |
 | [Workforce Management - Senior Associate Manager - Real Time (Bangkok, Kuala Lumpur, Gurgaon, Pune Based - Relocation Provided)](https://job-boards.greenhouse.io/agoda/jobs/8131828 "Full visa sponsorship and relocation assistance available.") | Agoda | Gurgaon, Bangkok, Pune & Kuala Lumpur | Aug 17 |
-| [Senior Kyriba Consultant](https://careers.zandersgroup.com/jobs/8211045-senior-kyriba-consultant "We arrange and support visas for international project work.") | zanders | Remote, India | Aug 12 |
 | [Senior/Staff Backend Engineer](https://jobs.ashbyhq.com/dualentry/bb7da28b-f93b-42ff-87dd-10fde58bb359 "Visa sponsorship and relocation support for a move to NYC  after 2 years’ tenure ") | DualEntry | Remote (India) | Feb 9, 2026 |
 | [Technical Support Engineer](https://jobs.ashbyhq.com/wispr-flow/c45eb438-a872-4dc0-9b81-9d76560f33df "We sponsor H1B, O1, EB1, L1, STEM OPT, and more.") | Wispr Flow | Bangalore | Aug 27, 2025 |
 
