@@ -1,0 +1,36 @@
+# Visa sponsorship jobs in Estonia
+
+28 open jobs, newest first. Updated 2027-01-01.
+
+| Company | Job | Place | The ad says | Posted |
+|---|---|---|---|---|
+| n8n | [Senior Legal Counsel, Product](https://jobs.ashbyhq.com/n8n/cc7a3cf6-44ea-4a49-9a0b-f929dea2a0d7) | Estonia | We can sponsor visas to Germany; | 2026-12-29 |
+| n8n | [GTM Strategy & Operations Manager, Post-Sales](https://jobs.ashbyhq.com/n8n/9f0b9aa8-d6d2-4284-b09a-440300db797b) | Estonia | We can sponsor visas to Germany; | 2026-12-28 |
+| n8n | [GTM Strategy & Operations Manager, EMEA](https://jobs.ashbyhq.com/n8n/a507eaef-98fd-4798-b233-5260eadd57e9) | Estonia | We can sponsor visas to Germany; | 2026-12-28 |
+| n8n | [Senior Customer Success Manager - French speaking (Remote)](https://jobs.ashbyhq.com/n8n/a443f3d2-a2e6-4cb6-a443-3e8bcf447776) | Estonia | We can sponsor visas to Germany; | 2026-12-28 |
+| n8n | [Talent Operations & Enablement Partner](https://jobs.ashbyhq.com/n8n/b220e418-7989-456b-a900-01bb9655992d) | Estonia | We can sponsor visas to Germany; | 2026-12-23 |
+| n8n | [Deployment Strategist \| Remote \| Europe](https://jobs.ashbyhq.com/n8n/8efd42da-94f8-4623-bdde-795edec5ce86) | Estonia | We can sponsor visas to Germany; | 2026-12-21 |
+| n8n | [Partner Enablement Manager (Remote EMEA)](https://jobs.ashbyhq.com/n8n/2e1ac6e2-90f7-4cb7-84b1-676465e76c79) | Estonia | We can sponsor visas to Germany; | 2026-12-18 |
+| n8n | [FDE Trainer - EMEA](https://jobs.ashbyhq.com/n8n/663737d5-cd95-4608-b2ac-d83bbb8936f1) | Estonia | We can sponsor visas to Germany; | 2026-12-14 |
+| n8n | [Partner Manager OEM](https://jobs.ashbyhq.com/n8n/adfc669a-07a2-4387-8b55-828550301efe) | Estonia | We can sponsor visas to Germany; | 2026-12-10 |
+| n8n | [Manager, Deployment Strategists - EMEA](https://jobs.ashbyhq.com/n8n/b3d7abe0-8766-4a75-9018-2f38cabe01c0) | Estonia | We can sponsor visas to Germany; | 2026-12-10 |
+| n8n | [Renewals Manager - Remote](https://jobs.ashbyhq.com/n8n/4dc9d6a7-3e1a-414a-b4eb-936e12ea07a9) | Estonia | We can sponsor visas to Germany; | 2026-12-04 |
+| n8n | [Head of Product Marketing (Remote Europe)](https://jobs.ashbyhq.com/n8n/bc280555-bb85-4fee-836c-3a93bf58beff) | Estonia | We can sponsor visas to Germany; | 2026-12-01 |
+| n8n | [Head of Field & Partner Marketing (Remote Europe)](https://jobs.ashbyhq.com/n8n/d17fc35f-9b66-412c-b2f1-a2e0c48eeccf) | Estonia | We can sponsor visas to Germany; | 2026-12-01 |
+| n8n | [Partner Delivery Manager \| Remote \| Europe](https://jobs.ashbyhq.com/n8n/01d9f6ac-4bc2-410d-aa2e-0bc7d471c210) | Estonia | We can sponsor visas to Germany; | 2026-11-30 |
+| n8n | [GTM Engineer](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) | Estonia | We can sponsor visas to Germany; | 2026-11-30 |
+| n8n | [Digital Programs and Webinar Manager](https://jobs.ashbyhq.com/n8n/6f3802ee-d01f-4009-8076-12e266d49ccf) | Estonia | We can sponsor visas to Germany; | 2026-11-30 |
+| n8n | [Group Product Manager - AI Experience](https://jobs.ashbyhq.com/n8n/e59937c7-8c6b-4023-83df-7f755accf6f7) | Estonia | We can sponsor visas to Germany; | 2026-11-27 |
+| n8n | [Senior Solutions Engineer (Remote Europe)](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) | Estonia | We can sponsor visas to Germany; | 2026-11-26 |
+| n8n | [Senior Customer Success Manager - German Speaking (Remote)](https://jobs.ashbyhq.com/n8n/42792a93-7090-40b1-a2fe-632ad230c08c) | Estonia | We can sponsor visas to Germany; | 2026-11-23 |
+| n8n | [Head of Product Design](https://jobs.ashbyhq.com/n8n/eee6e2dc-c565-4cef-adee-a054b59b1c28) | Estonia | We can sponsor visas to Germany; | 2026-11-19 |
+| n8n | [Head of Global Enterprise Renewals (EMEA - Remote)](https://jobs.ashbyhq.com/n8n/3d7b16dc-f9c2-4d3e-bac5-83abc21d8b48) | Estonia | We can sponsor visas to Germany; | 2026-11-19 |
+| n8n | [Forward Deployed Engineer - EMEA](https://jobs.ashbyhq.com/n8n/c9fc97fa-a473-4133-b3cb-502785649ecd) | Estonia | We can sponsor visas to Germany; | 2026-11-16 |
+| n8n | [Head of Enterprise Product](https://jobs.ashbyhq.com/n8n/cc5ce6e0-5d50-4cfd-a522-4304dc09d29b) | Estonia | We can sponsor visas to Germany; | 2026-11-11 |
+| n8n | [Staff Platform Engineer, Agentic Engineering](https://jobs.ashbyhq.com/n8n/24ad7d68-fac9-476c-b9fa-3410d73a6d7d) | Estonia | We can sponsor visas to Germany; | 2026-11-10 |
+| n8n | [Mid-Market Account Executive Rest of Region](https://jobs.ashbyhq.com/n8n/d89a03ea-b606-4237-8908-a7b2f34e414b) | Estonia | We can sponsor visas to Germany; | 2026-10-31 |
+| n8n | [Senior Product Manager (Enterprise)](https://jobs.ashbyhq.com/n8n/bcf96878-d41a-479d-b506-7753356077c4) | Estonia | We can sponsor visas to Germany; | 2026-10-22 |
+| n8n | [Senior Product Manager - Core Platform (Engine, Scale & Reliability)](https://jobs.ashbyhq.com/n8n/d418f8fb-b2f2-405e-8f22-db73dcf4e8b4) | Estonia | We can sponsor visas to Germany; | 2026-10-22 |
+| n8n | [Senior Product Manager (Licensing & Billing)](https://jobs.ashbyhq.com/n8n/163162f1-9873-45b4-932e-aff27beea78a) | Estonia | We can sponsor visas to Germany; | 2026-10-22 |
+
+[All countries](../README.md)
