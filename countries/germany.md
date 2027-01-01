@@ -1,15 +1,16 @@
 # Visa sponsorship jobs in Germany
 
-96 open jobs, newest first. Updated Jan 1, 2027. This page shows 94, and [the files](../README.md#files) have all of them.
+97 open jobs, newest first. Updated Jan 1, 2027. This page shows 95, and [the files](../README.md#files) have all of them.
 
 | Job | Company | Place | Posted |
 |---|---|---|---|
+| [Member of Commercial Staff](https://jobs.ashbyhq.com/Clera/573bbe79-5de7-42a2-802f-7d031fb032b5 "Visa sponsorship is available.") | Clera | Germany | Jan 1 |
+| [Founding GTM & Operations](https://jobs.ashbyhq.com/Clera/b0016188-38af-411e-990e-a4b4ffbd6692 "Visa sponsorship is available.") | Clera | Munich | Jan 1 |
 | [Senior Legal Counsel, Product](https://jobs.ashbyhq.com/n8n/cc7a3cf6-44ea-4a49-9a0b-f929dea2a0d7 "We can sponsor visas to Germany;") | n8n | Germany | Dec 29 |
 | [Senior Product Builder](https://vivid.jobs.personio.de/job/2955632 "We support relocation to Cyprus  visa, package  when needed.") | Vivid Money GmbH | Berlin and 1 more | Dec 29 |
 | [GTM Strategy & Operations Manager, Post-Sales](https://jobs.ashbyhq.com/n8n/9f0b9aa8-d6d2-4284-b09a-440300db797b "We can sponsor visas to Germany;") | n8n | Berlin, Germany and 1 more | Dec 28 |
 | [GTM Strategy & Operations Manager, EMEA](https://jobs.ashbyhq.com/n8n/a507eaef-98fd-4798-b233-5260eadd57e9 "We can sponsor visas to Germany;") | n8n | Germany | Dec 28 |
 | [Senior Customer Success Manager - French speaking (Remote)](https://jobs.ashbyhq.com/n8n/a443f3d2-a2e6-4cb6-a443-3e8bcf447776 "We can sponsor visas to Germany;") | n8n | Germany | Dec 28 |
-| [Founding Engineer](https://jobs.ashbyhq.com/Clera/ef32a9df-269d-43f5-a113-90365a4c362f "Visa sponsorship available") | Clera | Munich | Dec 27 |
 | [Expansion Lead – Germany/DACH](https://jobs.ashbyhq.com/spruce/d05d4e96-3b83-4932-af38-98479f430777 "🛂 Visa sponsorship available") | Spruce | Germany | Dec 24 |
 | [Founder's Associate – Germany/DACH](https://jobs.ashbyhq.com/spruce/44349366-b159-46f9-b208-2a455003694d "🛂 Visa sponsorship available") | Spruce | Germany | Dec 24 |
 | [Talent Operations & Enablement Partner](https://jobs.ashbyhq.com/n8n/b220e418-7989-456b-a900-01bb9655992d "We can sponsor visas to Germany;") | n8n | Germany | Dec 23 |

@@ -5,6 +5,10 @@
 | Job | Company | Place | Posted |
 |---|---|---|---|
 | [Scientist, In Vivo Pharmacology — Night Shift](https://jobs.ashbyhq.com/Capable/fc79d462-8c61-430d-bc46-545ad7d897b1 "We support visa sponsorship where appropriate, including O-1, H-1B, J-1, TN, and other employment-based …") | Capable Labs | San Francisco | Jan 1 |
+| [Founding Engineer](https://jobs.ashbyhq.com/Clera/5e80b5d8-016e-4939-88ea-679de047d37b "Visa sponsorship available") | Clera | San Francisco and 1 more | Jan 1 |
+| [Founding Product Engineer](https://jobs.ashbyhq.com/Clera/32494f89-f57b-4782-8654-da1ba92f81da "Visa sponsorship is available.") | Clera | San Francisco | Jan 1 |
+| [Growth Lead](https://jobs.ashbyhq.com/Clera/838a33b6-2d71-4abe-9183-95de4c08b1f3 "Visa sponsorship is available.") | Clera | United States | Jan 1 |
+| [GTM Engineer](https://jobs.ashbyhq.com/Clera/6e692686-65fd-4853-9d7d-5a9d9ef3c4a9 "Visa sponsorship is available.") | Clera | United States | Jan 1 |
 | [Growth & Marketing Intern / New Graduate](https://jobs.ashbyhq.com/Clera/220318b0-3382-4e64-a38c-7e830ebd6290 "Visa sponsorship is available.") | Clera | San Francisco | Jan 1 |
 | [Manager, Procurement - IT & Professional Services](https://jobs.lever.co/allegiantair/116a8d70-2c84-4c22-b857-85568f9620f2 "Visa Sponsorship Available") | Allegiant | Las Vegas, NV | Dec 31 |
 | [SOX Lead, Technical Accounting](https://job-boards.greenhouse.io/anthropic/jobs/5514304008 "Visa sponsorship: We do sponsor visas!") | Anthropic | San Francisco, CA | Dec 31 |
@@ -47,17 +51,11 @@
 | [Product Data Scientist (Growth)](https://jobs.ashbyhq.com/openart/94da224a-3f8b-4967-86e5-4ddee078ecc9 "Visa sponsorship available") | OpenArt AI | San Carlos, California, USA | Dec 28 |
 | [Data Scientist (B2B)](https://jobs.ashbyhq.com/openart/09bc1c33-a8e4-48ac-a831-de4c16a77636 "Visa sponsorship available") | OpenArt AI | San Carlos, California, USA | Dec 28 |
 | [Backend Engineer - Intercom](https://job-boards.greenhouse.io/verkada/jobs/5328023007 "We do sponsor and take over sponsorship of employment visas for this role.") | Verkada | San Mateo, CA United States | Dec 28 |
-| [Founding Engineer](https://jobs.ashbyhq.com/Clera/ef32a9df-269d-43f5-a113-90365a4c362f "Visa sponsorship available") | Clera | San Francisco | Dec 27 |
-| [CTO / Technical Lead](https://jobs.ashbyhq.com/Clera/3ee84c60-214c-4aad-bdb5-5e1296552dad "Visa sponsorship is available.") | Clera | Austin | Dec 27 |
-| [Founding Engineer, Infrastructure](https://jobs.ashbyhq.com/Clera/0e43c634-1dd5-48d2-8172-0847dce5f008 "Visa sponsorship is available.") | Clera | San Francisco | Dec 27 |
 | [AI Forward Deployed Strategist](https://jobs.ashbyhq.com/Clera/9a9c41aa-e532-4eed-9eff-31c21ff7d862 "Visa sponsorship is available.") | Clera | New York | Dec 27 |
-| [Senior Member of Technical Staff, Full Stack](https://jobs.ashbyhq.com/Clera/34085f46-bdb8-46b3-ba4d-7d80aad2713a "Visa sponsorship is available.") | Clera | San Francisco | Dec 27 |
 | [Compute & Infrastructure Counsel, Hardware](https://job-boards.greenhouse.io/anthropic/jobs/5519901008 "Visa sponsorship: We do sponsor visas!") | Anthropic | San Francisco, CA \| New York City, NY; Seattle, WA | Dec 26 |
 | [Legal Program Manager, AI Model Development](https://job-boards.greenhouse.io/anthropic/jobs/5516474008 "Visa sponsorship: We do sponsor visas!") | Anthropic | San Francisco, CA \| New York City, NY | Dec 26 |
 | [Research Engineer, AI Evals](https://jobs.ashbyhq.com/Clera/b0a0dd5e-6e3a-4160-b0e4-cf905bc4a2ec "Visa sponsorship is available.") | Clera | Palo Alto | Dec 26 |
 | [Forward Deployed Engineer](https://jobs.ashbyhq.com/Clera/ac577a31-1903-490f-a5b6-64b3ebdc9e93 "Visa sponsorship is available.") | Clera | San Francisco | Dec 26 |
-| [Founding Cloud Infrastructure Engineer](https://jobs.ashbyhq.com/Clera/d26f6121-76fa-45f1-879f-b75256ecebaa "Visa sponsorship is available.") | Clera | San Mateo | Dec 26 |
-| [Founding Software Engineer](https://jobs.ashbyhq.com/Clera/b664fc79-f503-4ab0-88aa-3a6368f7ecb2 "Visa sponsorship is available.") | Clera | United States and 1 more | Dec 25 |
 | [Infrastructure Engineer, Hardware](https://job-boards.greenhouse.io/riverai/jobs/4568832009 "Visa Sponsorship: We sponsor visas.") | River AI Inc. | Palo Alto, CA; Austin, TX | Dec 25 |
 | [Security Engineer, Platform Security](https://jobs.ashbyhq.com/aaru/b4cfdd8e-47e5-4236-908f-6ecdeafa9a61 "… equity participation, we offer comprehensive medical, vision, and dental coverage, visa sponsorship and relocation …") | Aaru | NYC | Dec 24 |
 | [Product Engineer](https://jobs.ashbyhq.com/hud/efebb114-5ae0-4b19-b934-972e8fb8161f "Visa Sponsorship: We provide support for relocation and visas for strong full-time candidates to …") | HUD | San Francisco and 1 more | Dec 24 |
@@ -261,6 +259,7 @@
 | [Data Scientist (Entry Level) - LLMs for Fraud Detection](https://apply.workable.com/j/26662D53C4 "Visa sponsorship") | DataVisor | Mountain View, California, United States | Dec 2 |
 | [Business Development Representative](https://jobs.ashbyhq.com/dualentry/697e626e-91ba-4af5-969f-f188616e9d81 "Visa & permanent residence sponsorship") | DualEntry | New York City | Dec 2 |
 | [Brand & Visual Designer](https://jobs.ashbyhq.com/hud/8e9bcc66-99ca-4ea1-8dc7-0dc80073a0ae "Visa Sponsorship: We provide support for relocation and visas for strong full-time candidates to …") | HUD | San Francisco | Dec 2 |
+| [Member of Technical Staff](https://apply.workable.com/j/4C6BCDA18E "Visa Sponsorship: H-1B, O-1, OPT Available") | JeffreyM Consulting | San Francisco, California, United States | Dec 2 |
 | [Senior Software Engineer - Machine Learning - Learned Autonomy Behavior](https://job-boards.greenhouse.io/latitude/jobs/8439533 "Visa sponsorship is available for this position.") | Latitude AI | Pittsburgh, PA, Palo Alto, CA, Detroit, MI, Remote | Dec 2 |
 | [Senior DevOps Engineer, Platform Infrastructure](https://jobs.ashbyhq.com/merciv/5c99f130-fe72-4927-af6a-2471c75a45e8 "Visa sponsorship available") | Merciv | New York City | Dec 2 |
 | [Head of Product Marketing (East Coast US)](https://jobs.ashbyhq.com/n8n/4ff9131b-5a83-4590-8231-022a17d211f6 "We can sponsor visas to Germany;") | n8n | New York, United States and 7 more | Dec 2 |
@@ -914,6 +913,7 @@
 | [Member of Technical Staff — Model Optimization and Inference (Experienced)](https://job-boards.greenhouse.io/nuancelabs/jobs/4277592009 "Visa sponsorship: We sponsor visas  O-1, H-1B, green card, etc  from day one.") | Nuance Labs | Seattle, Washington | Jun 5 |
 | [Product Engineer (Software Engineer)](https://jobs.ashbyhq.com/Clera/17eb107d-0a6f-4756-9d94-7e4ad8a31e9c "Visa sponsorship is available.") | Clera | San Francisco | Jun 3 |
 | [Founding Engineer (Full-Stack)](https://jobs.ashbyhq.com/Clera/ff2226e8-25cd-4174-8ea4-76a948a907d1 "Visa sponsorship available") | Clera | San Francisco | Jun 3 |
+| [Founding Software Engineer](https://jobs.ashbyhq.com/Clera/a4a3f45b-6227-491f-af9b-4f18f77878cc "Visa sponsorship available") | Clera | San Francisco | Jun 3 |
 | [Founding Engineer Intern](https://jobs.ashbyhq.com/Clera/d3c69268-3324-4a84-b911-7a4303672767 "Visa sponsorship is available.") | Clera | San Francisco | Jun 3 |
 | [Senior/Staff Software Engineer (Platform)](https://jobs.ashbyhq.com/Clera/a46a819d-ce7b-4e51-b750-e932d9d1147a "Visa sponsorship available") | Clera | San Francisco | Jun 3 |
 | [Senior Android Software Engineer](https://jobs.ashbyhq.com/Clera/ea3d25a8-fa4d-4419-b9fd-a64713801fc0 "Visa sponsorship available") | Clera | San Francisco | Jun 3 |

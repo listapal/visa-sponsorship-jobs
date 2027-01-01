@@ -1,6 +1,6 @@
 # Visa sponsorship jobs in Greece
 
-31 open jobs, newest first. Updated Jan 1, 2027.
+32 open jobs, newest first. Updated Jan 1, 2027.
 
 | Job | Company | Place | Posted |
 |---|---|---|---|
@@ -33,6 +33,7 @@
 | [Senior Product Manager (Enterprise)](https://jobs.ashbyhq.com/n8n/bcf96878-d41a-479d-b506-7753356077c4 "We can sponsor visas to Germany;") | n8n | Greece | Oct 22 |
 | [Senior Product Manager - Core Platform (Engine, Scale & Reliability)](https://jobs.ashbyhq.com/n8n/d418f8fb-b2f2-405e-8f22-db73dcf4e8b4 "We can sponsor visas to Germany;") | n8n | Greece | Oct 22 |
 | [Senior Product Manager (Licensing & Billing)](https://jobs.ashbyhq.com/n8n/163162f1-9873-45b4-932e-aff27beea78a "We can sponsor visas to Germany;") | n8n | Greece | Oct 22 |
+| [Senior AI Researcher ML Engineer Cognitive Computing](https://apply.workable.com/j/37AD2FC705 "Location: Athens, Greece  Full Relocation & EU Blue Card Sponsorship Provided ") | Athena Cloud Limited | Athens, Attica, Greece | Aug 20 |
 | [Baker (Artisan Bread Specialist)](https://apply.workable.com/j/228E59FA2B "Immigration legal assistance") | MADEL FOOD Ltd. | Glyfada, Attica, Greece | Mar 23 |
 | [Portuguese Customer Advisor \| Athens](https://apply.workable.com/j/481AB3E132 "Visa support") | Cross Border Talents | Athens, Attica, Greece | Feb 22, 2022 |
 

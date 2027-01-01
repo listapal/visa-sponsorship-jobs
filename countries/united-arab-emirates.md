@@ -1,6 +1,6 @@
 # Visa sponsorship jobs in United Arab Emirates
 
-20 open jobs, newest first. Updated Jan 1, 2027.
+21 open jobs, newest first. Updated Jan 1, 2027.
 
 | Job | Company | Place | Posted |
 |---|---|---|---|
@@ -12,6 +12,7 @@
 | [Senior Azure Platform Engineer](https://apply.workable.com/j/CE0F3B4176 "Visa Sponsorship for the successful individual") | Deeplight | Abu Dhabi, Abu Dhabi, United Arab Emirates | Dec 7 |
 | [2027 Graduate Programme - Middle East](https://job-boards.greenhouse.io/fgsglobal/jobs/5303039007 "We will support candidates with their visa application") | FGS Global | Dubai; Riyadh | Nov 26 |
 | [Business Development Manager (MENA)](https://job-boards.eu.greenhouse.io/fxpro/jobs/5007521101 "Visa/work permit support") | FxPro | Dubai | Oct 19 |
+| [Video Editor & Producer (AI & Performance Ads) Remote in Dubai](https://apply.workable.com/j/3BBDFE3902 "Visa sponsorship") | PetLabCo. | Dubai, Dubai, United Arab Emirates | Oct 14 |
 | [Senior Specialist, Global Payment Business Development & Operations](https://job-boards.eu.greenhouse.io/bybit/jobs/4982408101 "We offer a competitive compensation package and visa support.") | Bybit | Abu Dhabi, UAE; Kuala Lumpur, Malaysia | Oct 8 |
 | [Product Manager](https://apply.workable.com/j/EE1654DAFF "… operating across Europe, the US, the UK, and the UAE, we offer visa sponsorship.") | Rightangled | Dubai, Dubai, United Arab Emirates | Oct 2 |
 | [Member of Technical Staff (UAE)](https://jobs.ashbyhq.com/odewithanthropic/a546a133-5856-4372-a960-f3632bec207f "🪪 Visa sponsorship") | Ode with Anthropic | Dubai Office | Aug 14 |
