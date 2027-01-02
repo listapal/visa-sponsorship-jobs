@@ -1,6 +1,6 @@
 # Visa sponsorship jobs in Germany
 
-97 open jobs, newest first. Updated Jan 1, 2027. This page shows 95, and [the files](../README.md#files) have all of them.
+97 open jobs, newest first. Updated Jan 2, 2027. This page shows 95, and [the files](../README.md#files) have all of them.
 
 | Job | Company | Place | Posted |
 |---|---|---|---|

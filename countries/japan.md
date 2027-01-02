@@ -1,6 +1,6 @@
 # Visa sponsorship jobs in Japan
 
-47 open jobs, newest first. Updated Jan 1, 2027.
+47 open jobs, newest first. Updated Jan 2, 2027.
 
 | Job | Company | Place | Posted |
 |---|---|---|---|
@@ -13,8 +13,8 @@
 | [Business Development Representative](https://job-boards.greenhouse.io/anthropic/jobs/5496910008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Tokyo, Japan | Dec 16 |
 | [Applied Research Engineer (International Projects)](https://apply.workable.com/j/637B477BC2 "Visa sponsorship is available") | Sakana AI | 港区麻布台1-3-1 麻布台ヒルズ森JPタワー22F, Tokyo, Japan | Dec 16 |
 | [Applied AI Architect](https://job-boards.greenhouse.io/anthropic/jobs/5509643008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Tokyo, Japan | Dec 14 |
-| [Cybersecurity Sales Specialist](https://job-boards.greenhouse.io/anthropic/jobs/5509432008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Tokyo, Japan | Dec 14 |
-| [Applied AI Architect, Cyber](https://job-boards.greenhouse.io/anthropic/jobs/5507449008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Tokyo, Japan | Dec 10 |
+| [Cybersecurity Sales Specialist](https://job-boards.greenhouse.io/anthropic/jobs/5509434008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Tokyo, Japan | Dec 14 |
+| [Applied AI Architect, Cyber](https://job-boards.greenhouse.io/anthropic/jobs/5507447008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Tokyo, Japan | Dec 10 |
 | [Forward Deployed Engineer](https://job-boards.greenhouse.io/anthropic/jobs/5497409008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Tokyo, Japan | Dec 4 |
 | [Product Manager, Ads Marketplace](https://apply.workable.com/j/3A2B7BEC23 "Visa sponsorship and overseas relocation support available for eligible candidates") | SmartNews | Shibuya, Tokyo, Japan | Dec 4 |
 | [Partner Sales Manager](https://job-boards.greenhouse.io/anthropic/jobs/5497417008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Tokyo, Japan | Dec 2 |
@@ -28,7 +28,7 @@
 | [Enterprise Account Executive](https://job-boards.greenhouse.io/anthropic/jobs/5477774008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Tokyo, Japan | Nov 10 |
 | [Engineering Manager - Warehouse Execution](https://apply.workable.com/j/E40553C9CF "Visa sponsorship") | Rapyuta Robotics | Koto City, Tokyo, Japan | Oct 29 |
 | [Technical Support Engineer (Bilingual English/Japanese)](https://job-boards.greenhouse.io/verkada/jobs/5269983007 "We do sponsor and take over sponsorship of employment visas for this role.") | Verkada | Tokyo, Japan | Oct 23 |
-| [Regional Research Economist, Economic Research](https://job-boards.greenhouse.io/anthropic/jobs/5460519008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Tokyo, Japan | Oct 22 |
+| [Regional Research Economist, Economic Research](https://job-boards.greenhouse.io/anthropic/jobs/5460515008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Tokyo, Japan | Oct 22 |
 | [Senior Electronics Engineer - Robotics](https://apply.workable.com/j/2C27D4ED5C "Visa sponsorship") | Rapyuta Robotics | Tokyo, Tokyo, Japan | Oct 22 |
 | [Customer Success Manager](https://job-boards.greenhouse.io/anthropic/jobs/5451376008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Tokyo, Japan | Oct 21 |
 | [IT Security & Compliance Lead](https://apply.workable.com/j/21E5E580E6 "VISA application support") | Rapyuta Robotics | Koto City, Tokyo, Japan | Oct 8 |

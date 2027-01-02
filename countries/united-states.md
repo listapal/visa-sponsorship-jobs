@@ -1,6 +1,6 @@
 # Visa sponsorship jobs in the United States
 
-1,757 open jobs, newest first. Updated Jan 1, 2027. This page shows 1,000, and [the files](../README.md#files) have all of them.
+1,758 open jobs, newest first. Updated Jan 2, 2027. This page shows 1,000, and [the files](../README.md#files) have all of them.
 
 | Job | Company | Place | Posted |
 |---|---|---|---|
@@ -996,7 +996,7 @@
 | [Deployment Lead, NYC](https://jobs.ashbyhq.com/aaru/807d62c0-7bc4-453c-9a60-d6e35b65c993 "… equity participation, we offer comprehensive medical, vision, and dental coverage, visa sponsorship and relocation …") | Aaru | NYC | Mar 10 |
 | [Postdoctoral Associate, Thin Films](https://jobs.ashbyhq.com/periodic-labs/98837207-657f-4116-a112-d8dc6184b49e "Visa sponsorship: Yes, we sponsor visas.") | Periodic Labs | Menlo Park, CA | Mar 10 |
 | [Founding Full Stack Engineer (FinTech & EdTech)](https://apply.workable.com/j/E001CE3E7F "Visa sponsorship available.") | EQL Tech | San Francisco, California, United States | Mar 9 |
-| [Founding Marketplace GM](https://apply.workable.com/j/513DE355C2 "Visa sponsorship available.") | EQL Tech | San Francisco, California, United States and 1 more | Mar 8 |
+| [Founding Marketplace GM](https://apply.workable.com/j/513DE355C2 "Visa sponsorship available.") | EQL Tech | San Francisco, California, United States and 1 more | Mar 8, 2026 |
 | [Senior Software Engineer](https://jobs.ashbyhq.com/artie/9a743ac5-2228-4522-895f-139dac5426a2 "Visa sponsorship available") | Artie | San Francisco | Mar 4, 2026 |
 | [Product Designer](https://jobs.ashbyhq.com/ARQ/10db429f-9eae-4631-850c-b7017e0ee9af "Ideally based in London or willing to relocate  ARQ can sponsor your visa ") | ARQ | New York | Mar 3, 2026 |
 | [Senior ML/AI Engineer, Agentic Intelligence](https://jobs.ashbyhq.com/merciv/cfc83630-6c4a-470a-a878-d5e8e5504862 "Visa sponsorship available") | Merciv | New York City | Mar 2, 2026 |

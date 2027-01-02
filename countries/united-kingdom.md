@@ -1,6 +1,6 @@
 # Visa sponsorship jobs in the United Kingdom
 
-276 open jobs, newest first. Updated Jan 1, 2027. This page shows 275, and [the files](../README.md#files) have all of them.
+276 open jobs, newest first. Updated Jan 2, 2027. This page shows 275, and [the files](../README.md#files) have all of them.
 
 | Job | Company | Place | Posted |
 |---|---|---|---|
@@ -132,7 +132,7 @@
 | [Strategic Account Executive - London](https://jobs.ashbyhq.com/claimsorted/d33f3ef2-e30a-4224-8a0a-bb121ae0736a "Able to work in the UK  we offer Skilled Worker visa sponsorship ") | ClaimSorted | London | Oct 28 |
 | [Customer Success Programs & Enablement Manager](https://jobs.ashbyhq.com/n8n/85792d42-b352-4b43-bf54-0945206c319f "We can sponsor visas to Germany;") | n8n | United Kingdom | Oct 28 |
 | [Senior/Staff Backend Engineer (London, Hybrid)](https://jobs.ashbyhq.com/dualentry/91847f14-adfa-450b-8b90-9cf22ea64d3a "Visa sponsorship and relocation support for a move to NYC  after 2 years' tenure ") | DualEntry | London, UK (Hybrid) | Oct 27 |
-| [Regional Research Economist, Economic Research](https://job-boards.greenhouse.io/anthropic/jobs/5460519008 "Visa sponsorship: We do sponsor visas!") | Anthropic | London, UK | Oct 22 |
+| [Regional Research Economist, Economic Research](https://job-boards.greenhouse.io/anthropic/jobs/5460515008 "Visa sponsorship: We do sponsor visas!") | Anthropic | London, UK | Oct 22 |
 | [Senior Product Manager (Enterprise)](https://jobs.ashbyhq.com/n8n/bcf96878-d41a-479d-b506-7753356077c4 "We can sponsor visas to Germany;") | n8n | United Kingdom | Oct 22 |
 | [Senior Product Manager - Core Platform (Engine, Scale & Reliability)](https://jobs.ashbyhq.com/n8n/d418f8fb-b2f2-405e-8f22-db73dcf4e8b4 "We can sponsor visas to Germany;") | n8n | United Kingdom | Oct 22 |
 | [Senior Product Manager (Licensing & Billing)](https://jobs.ashbyhq.com/n8n/163162f1-9873-45b4-932e-aff27beea78a "We can sponsor visas to Germany;") | n8n | United Kingdom | Oct 22 |
@@ -207,7 +207,7 @@
 | [Account Executive, Enterprise, UK - (Public Sector)](https://jobs.ashbyhq.com/mistral.ai/92bec998-453a-46e5-a037-1c732321ae3f "🌎 Visa sponsorship") | Mistral | London | Sep 8 |
 | [Head of Operations](https://jobs.ashbyhq.com/SASH/1cfbcfb5-4237-4e52-8b40-0849edd5a533 "Location: London  UK  or Singapore preferred  we can sponsor work visas .") | Singapore AI Safety Hub | London | Sep 3 |
 | [Technical Support Engineer](https://job-boards.greenhouse.io/verkada/jobs/5223282007 "We do sponsor and take over sponsorship of employment visas for this role.") | Verkada | London | Aug 27 |
-| [Software Engineer, Business Technology](https://job-boards.greenhouse.io/anthropic/jobs/5400153008 "Visa sponsorship: We do sponsor visas!") | Anthropic | London, UK | Aug 24 |
+| [Software Engineer, Business Technology](https://job-boards.greenhouse.io/anthropic/jobs/5400160008 "Visa sponsorship: We do sponsor visas!") | Anthropic | London, UK | Aug 24 |
 | [Networking & Interconnect Systems - Member of Technical Staff](https://jobs.ashbyhq.com/callosum/8262ffb3-fcc0-4b71-8446-61b4316a4561 "We offer Visa sponsorship and relocation benefits to hire the best in the world") | Callosum | London | Aug 20 |
 | [Automated Program Optimisation - Member of Technical Staff](https://jobs.ashbyhq.com/callosum/8c29b53f-f173-4192-b61d-952c577bd001 "We offer Visa sponsorship and relocation benefits to hire the best in the world") | Callosum | London | Aug 20 |
 | [Security Lead - Member of Technical Staff](https://jobs.ashbyhq.com/callosum/ab687a5e-300e-419a-b1b5-449013680e81 "We offer Visa sponsorship and relocation benefits to hire the best in the world") | Callosum | London | Aug 20 |
@@ -249,7 +249,7 @@
 | [Senior Product Engineer](https://jobs.ashbyhq.com/ankar/9bccbebb-3a1a-480a-a71a-03d08d0c714d "Visa sponsorship: Yes") | Ankar | London | May 8 |
 | [Finance Forecasting Modeller](https://job-boards.greenhouse.io/monzo/jobs/7904675 "✅ We can sponsor visas") | Monzo | UK | May 8 |
 | [Quantum Error Correction Engineer](https://planqc-gmbh.jobs.personio.de/job/2623985 "Relocation and visa support.") | PlanQC GmbH | Cambridge (UK) | May 5 |
-| [Research Engineer, Machine Learning (RL Velocity)](https://job-boards.greenhouse.io/anthropic/jobs/5198074008 "Visa sponsorship: We do sponsor visas!") | Anthropic | London, UK | Apr 23 |
+| [Research Engineer, Machine Learning (RL Velocity)](https://job-boards.greenhouse.io/anthropic/jobs/5198108008 "Visa sponsorship: We do sponsor visas!") | Anthropic | London, UK | Apr 23 |
 | [Medical Writer](https://apply.workable.com/j/0E97A3466E "Visa Sponsorship") | Costello Medical | Cambridge, England, United Kingdom and 3 more | Apr 14 |
 | [Product Director, Flex (Borrowing)](https://job-boards.greenhouse.io/monzo/jobs/7775842 "✅ We can sponsor visas") | Monzo | London | Apr 2 |
 | [Research Engineer, Pretraining](https://job-boards.greenhouse.io/anthropic/jobs/5119713008 "Visa sponsorship: We do sponsor visas!") | Anthropic | London, UK | Feb 17, 2026 |

@@ -1,12 +1,12 @@
 # Visa sponsorship jobs
 
-**2,471 open jobs at 262 companies whose ad says they sponsor a visa.** Updated every day, last on Jan 1, 2027.
+**2,472 open jobs at 262 companies whose ad says they sponsor a visa.** Updated every day, last on Jan 2, 2027.
 
 ### [Search all jobs](https://listapal.pages.dev/visa-sponsorship-jobs)
 
 Each job comes straight from the company's own career page. Point at a job to see what its ad says about the visa. Star this page to find it again tomorrow.
 
-**By country:** [United States](countries/united-states.md) 1,757, [United Kingdom](countries/united-kingdom.md) 276, [Germany](countries/germany.md) 97, [Spain](countries/spain.md) 77, [Netherlands](countries/netherlands.md) 58, [Singapore](countries/singapore.md) 52, [Ireland](countries/ireland.md) 51, [Japan](countries/japan.md) 47, [Portugal](countries/portugal.md) 43, [Cyprus](countries/cyprus.md) 43, [Poland](countries/poland.md) 40, [Austria](countries/austria.md) 39, [Denmark](countries/denmark.md) 36, [Czechia](countries/czechia.md) 36, [Finland](countries/finland.md) 36, [Belgium](countries/belgium.md) 35, [Hungary](countries/hungary.md) 33, [Greece](countries/greece.md) 32, [Serbia](countries/serbia.md) 31, [Bulgaria](countries/bulgaria.md) 31, [Australia](countries/australia.md) 31, [Croatia](countries/croatia.md) 29, [Estonia](countries/estonia.md) 28, [Norway](countries/norway.md) 27, [Latvia](countries/latvia.md) 27, [France](countries/france.md) 27, [Slovenia](countries/slovenia.md) 26, [Lithuania](countries/lithuania.md) 26, [Slovakia](countries/slovakia.md) 25, [Canada](countries/canada.md) 23, [China](countries/china.md) 21, [United Arab Emirates](countries/united-arab-emirates.md) 21, [South Korea](countries/south-korea.md) 13, [India](countries/india.md) 13, [Romania](countries/romania.md) 8, [Switzerland](countries/switzerland.md) 7, [Italy](countries/italy.md) 6, [Hong Kong](countries/hong-kong.md) 5, [Malaysia](countries/malaysia.md) 5
+**By country:** [United States](countries/united-states.md) 1,758, [United Kingdom](countries/united-kingdom.md) 276, [Germany](countries/germany.md) 97, [Spain](countries/spain.md) 77, [Netherlands](countries/netherlands.md) 58, [Singapore](countries/singapore.md) 52, [Ireland](countries/ireland.md) 51, [Japan](countries/japan.md) 47, [Portugal](countries/portugal.md) 43, [Cyprus](countries/cyprus.md) 43, [Poland](countries/poland.md) 40, [Austria](countries/austria.md) 39, [Denmark](countries/denmark.md) 36, [Czechia](countries/czechia.md) 36, [Finland](countries/finland.md) 36, [Belgium](countries/belgium.md) 35, [Hungary](countries/hungary.md) 33, [Greece](countries/greece.md) 32, [Serbia](countries/serbia.md) 31, [Bulgaria](countries/bulgaria.md) 31, [Australia](countries/australia.md) 31, [Croatia](countries/croatia.md) 29, [Estonia](countries/estonia.md) 28, [Norway](countries/norway.md) 27, [Latvia](countries/latvia.md) 27, [France](countries/france.md) 27, [Slovenia](countries/slovenia.md) 26, [Lithuania](countries/lithuania.md) 26, [Slovakia](countries/slovakia.md) 25, [Canada](countries/canada.md) 23, [China](countries/china.md) 21, [United Arab Emirates](countries/united-arab-emirates.md) 21, [South Korea](countries/south-korea.md) 13, [India](countries/india.md) 13, [Romania](countries/romania.md) 8, [Switzerland](countries/switzerland.md) 7, [Italy](countries/italy.md) 6, [Hong Kong](countries/hong-kong.md) 5, [Malaysia](countries/malaysia.md) 5
 
 ## Newest in the United States
 
@@ -213,7 +213,7 @@ Each job comes straight from the company's own career page. Point at a job to se
 | [Production Supervisor](https://jobs.ashbyhq.com/Fab2/88b7f2ca-6200-43a9-8f38-a5faad204076 "Visa Sponsorship") | Fab2 | Austin | Nov 3 |
 | [Senior Research Scientist/Engineer, Deception](https://jobs.ashbyhq.com/far.ai/a9146902-8d64-4324-9eeb-ce648944bcf4 "We sponsor visas for in-person employees.") | FAR.AI | Berkeley Office and 1 more | Nov 3 |
 
-[All 1,757 in the United States](countries/united-states.md)
+[All 1,758 in the United States](countries/united-states.md)
 
 ## Files
 
@@ -227,9 +227,13 @@ Once a day, [a script](https://github.com/listapal/public-job-board-apis/tree/ma
 
 A company can change its mind, so read the ad before you apply. Found a mistake? [Open an issue](../../issues) with the link to the job.
 
+## Does a company sponsor H-1B?
+
+[Search 2,296 companies that are hiring](https://listapal.pages.dev/h1b-sponsors) and had H-1B workers approved in the official U.S. records for fiscal year 2026: new hires, transfers and renewals.
+
 ## Ask your AI assistant
 
-Add this free connector to Claude, ChatGPT, Cursor or VS Code, then ask for the jobs you want. No key or sign-in.
+Add this free connector to Claude, ChatGPT, Cursor or VS Code, then ask for the jobs you want, or whether a company sponsors H-1B. No key or sign-in.
 
 ```
 https://listapal.pages.dev/mcp/visa-jobs

@@ -1,6 +1,6 @@
 # Visa sponsorship jobs in Singapore
 
-52 open jobs, newest first. Updated Jan 1, 2027.
+52 open jobs, newest first. Updated Jan 2, 2027.
 
 | Job | Company | Place | Posted |
 |---|---|---|---|
@@ -22,7 +22,7 @@
 | [Outbound Account Executive - Singapore](https://jobs.ashbyhq.com/hud/b45c2a8c-7de0-4e21-a21f-bb3c9db2f318 "Visa Sponsorship: We provide support for relocation and visas for strong full-time candidates to …") | HUD | Singapore | Oct 29 |
 | [Enterprise Account Executive - Manufacturing Industries, Taiwan](https://job-boards.greenhouse.io/anthropic/jobs/5448366008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Singapore | Oct 24 |
 | [Design Engineer](https://jobs.ashbyhq.com/hud/8dc43ee3-21ad-42ba-8cf9-34fdeecfcf58 "Visa Sponsorship: We provide support for relocation and visas for strong full-time candidates to …") | HUD | Singapore | Oct 24 |
-| [Regional Research Economist, Economic Research](https://job-boards.greenhouse.io/anthropic/jobs/5460519008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Singapore | Oct 22 |
+| [Regional Research Economist, Economic Research](https://job-boards.greenhouse.io/anthropic/jobs/5460515008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Singapore | Oct 22 |
 | [Finance & Strategy, Deal Strategy - APAC](https://job-boards.greenhouse.io/anthropic/jobs/5448886008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Singapore | Oct 9 |
 | [Research Engineer, Robotics Evals](https://jobs.ashbyhq.com/hud/39c8fa50-23a9-4345-9068-517bafa4ea84 "Visa Sponsorship: We provide support for relocation and visas for strong full-time candidates to …") | HUD | Singapore | Oct 2 |
 | [Senior Research Manager](https://jobs.ashbyhq.com/hud/7b78d641-69cc-4c5a-8cd7-276c7229eedd "Visa Sponsorship: We provide support for relocation and visas for strong full-time candidates to …") | HUD | Singapore | Sep 26 |

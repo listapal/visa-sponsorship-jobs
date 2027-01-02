@@ -1,6 +1,6 @@
 # Visa sponsorship jobs in China
 
-21 open jobs, newest first. Updated Jan 1, 2027.
+21 open jobs, newest first. Updated Jan 2, 2027.
 
 | Job | Company | Place | Posted |
 |---|---|---|---|

@@ -1,6 +1,6 @@
 # Visa sponsorship jobs in Australia
 
-31 open jobs, newest first. Updated Jan 1, 2027.
+31 open jobs, newest first. Updated Jan 2, 2027.
 
 | Job | Company | Place | Posted |
 |---|---|---|---|
@@ -17,13 +17,13 @@
 | [Strategic Pursuits Lead - APAC](https://job-boards.greenhouse.io/anthropic/jobs/5499034008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Sydney, Australia | Dec 4 |
 | [Community Engagement Manager, Data Centres (Australia)](https://job-boards.greenhouse.io/anthropic/jobs/5493884008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Victoria, Australia \| Remote-Friendly, Australia | Dec 1 |
 | [IT Support Engineer](https://job-boards.greenhouse.io/anthropic/jobs/5487287008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Sydney, Australia | Nov 30 |
-| [Applied AI Architect, Beneficial Deployment](https://job-boards.greenhouse.io/anthropic/jobs/5486780008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Sydney, Australia | Nov 20 |
+| [Applied AI Architect, Beneficial Deployment](https://job-boards.greenhouse.io/anthropic/jobs/5486776008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Sydney, Australia | Nov 20 |
 | [Partner Marketing Lead, APAC](https://job-boards.greenhouse.io/anthropic/jobs/5473362008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Sydney, Australia | Nov 13 |
 | [Partner Account Manager, ANZ](https://job-boards.greenhouse.io/anthropic/jobs/5475150008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Sydney, Australia | Nov 10 |
 | [Transaction Principal](https://job-boards.greenhouse.io/anthropic/jobs/5447793008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Sydney, Australia | Nov 10 |
 | [Revenue Strategy and Operations , ANZ](https://job-boards.greenhouse.io/anthropic/jobs/5475156008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Sydney, Australia | Nov 9 |
 | [Applied AI Architect, Partnerships](https://job-boards.greenhouse.io/anthropic/jobs/5472677008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Sydney, Australia | Nov 4 |
-| [Regional Research Economist, Economic Research](https://job-boards.greenhouse.io/anthropic/jobs/5460519008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Sydney, Australia | Oct 22 |
+| [Regional Research Economist, Economic Research](https://job-boards.greenhouse.io/anthropic/jobs/5460515008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Sydney, Australia | Oct 22 |
 | [Field Sales Consultant](https://apply.workable.com/j/C5788CFF19 "… Backpackers welcome - we offer a 6 month contract for working holiday visa holders") | Red Energy | Sydney, New South Wales, Australia and 2 more | Oct 14 |
 | [Consultant Opportunities in Australia with Pulse Jobs](https://job-boards.greenhouse.io/pulse/jobs/8011488003 "… support: employers can sponsor visas, and I'll point you to the right route for …") | Pulse Healthcare | Sydney | Oct 2 |
 | [Head of Customer Success, APAC](https://job-boards.greenhouse.io/anthropic/jobs/5424443008 "Visa sponsorship: We do sponsor visas!") | Anthropic | Sydney, Australia | Sep 28 |
